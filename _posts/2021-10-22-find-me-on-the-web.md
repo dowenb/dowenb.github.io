@@ -19,8 +19,6 @@ The home page of my Full Snack Tester website has links to the majority of my so
 
 [https://www.fullsnacktester.com/](https://www.fullsnacktester.com/ "https://www.fullsnacktester.com/")
 
-My current Twitter account is also [@fullsnacktester](https://twitter.com/FullSnackTester)
-
 ### Quick summary of other links
 
 * [https://linktr.ee/dowenb](https://linktr.ee/dowenb "https://linktr.ee/dowenb")

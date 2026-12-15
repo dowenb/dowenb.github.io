@@ -30,8 +30,6 @@ I'd leave to hear from you, your opinion on Yak Shaving, and what you might do a
 
 You can get in touch with me on the socials, start the conversations "[Yakety yak](https://www.youtube.com/watch?v=epCN0f7FTIY)", or don't, it's up to you:
 
-Twitter: [FullSnackTester](https://twitter.com/fullsnacktester)
-
 Blue Sky: [FullSnackTester](https://bsky.app/profile/fullsnacktester.bsky.social)
 
 LinkedIn: [dowenb](https://www.linkedin.com/in/dowenb/)
