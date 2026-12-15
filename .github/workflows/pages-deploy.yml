@@ -47,6 +47,11 @@ jobs:
           ruby-version: 3.3 # reads from a '.ruby-version' or '.tools-version' file if 'ruby-version' is omitted
           bundler-cache: true
 
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22 # @tinacms/cli 4 requires 22 or 24
+
       - name: NPM Install
         run: npm ci
 
