@@ -1,0 +1,56 @@
+name: "Check pull request"
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: 3.3
+          bundler-cache: true
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22 # @tinacms/cli 4 requires 22 or 24
+
+      - name: NPM Install
+        run: npm ci
+
+      # TinaCloud rejects the deploy if its schema differs from tina-lock.json, ignoring the version.
+      - name: Check tina-lock.json is up to date
+        run: |
+          npx tinacms dev --noTelemetry -c "true"
+          norm() { jq -S 'del(.schema.version)'; }
+          if ! diff -q <(git show HEAD:tina/tina-lock.json | norm) <(norm < tina/tina-lock.json); then
+            echo "::error::tina/tina-lock.json is out of date. Run 'npm ci && npx tinacms dev', stop it, then commit the file."
+            exit 1
+          fi
+
+      # Placeholder credentials: pull requests do not get the TinaCloud secrets.
+      - name: Build TinaCMS
+        env:
+          TINA_PUBLIC_CLIENT_ID: 00000000-0000-0000-0000-000000000000
+          TINA_TOKEN: placeholder
+        run: npx tinacms build --noTelemetry --skip-cloud-checks --skip-indexing --skip-search-index
+
+      - name: Build site
+        run: bundle exec jekyll b
+        env:
+          JEKYLL_ENV: "production"
+
+      - name: Test site
+        run: |
+          bundle exec htmlproofer _site --disable-external --allow_hash_href --no-enforce-https --allow-missing-href --ignore-files "_site/admin/index.html"
