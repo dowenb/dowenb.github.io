@@ -9,6 +9,7 @@ categories:
   - Automation
 redirect_from:
   - /how-to-make-a-start-with-test-automation/
+last_modified_at: '2023-06-12 19:42:55 +0000'
 ---
 
 Sometimes, people ask me how to make a start in Test Automation, or as you might correctly hear it called automated checks. While there is no one answer, because of course it depends, I can pose some questions for you to ask yourself and point you to some great resources, so lets goooo!

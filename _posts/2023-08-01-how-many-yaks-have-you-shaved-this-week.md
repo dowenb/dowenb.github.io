@@ -8,6 +8,7 @@ categories: Quality
 tags:
   - process
   - agile
+last_modified_at: 2023-07-31T23:00:00.000Z
 ---
 
 A quick bonus post today, I'm enjoying writing long-form posts weekly, but I wanted to sneak in a little one, enjoy.
