@@ -31,9 +31,6 @@ url: 'https://www.dowen.me.uk'
 github:
   username: dowenb            # change to your github username
 
-twitter:
-  username: FullSnackTester            # change to your twitter username
-
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
@@ -41,7 +38,6 @@ social:
   email: ben@dowen.me.uk             # change to your email address
   links:
     # The first element serves as the copyright owner's link
-    # https://twitter.com/fullsnacktester      # change to your twitter homepage
     - https://github.com/dowenb       # change to your github homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username

@@ -34,8 +34,6 @@ The daily celebration of the software testing community, started in 2020 has gon
 
 ## Contact me
 
-I am especially active on Twitter, and occasionally check LinkedIn.
-
-[https://twitter.com/fullsnacktester](https://twitter.com/fullsnacktester "FullSnackTester on Twitter")
+You can find me on LinkedIn.
 
 [https://www.linkedin.com/in/dowenb/](https://www.linkedin.com/in/dowenb/ "https://www.linkedin.com/in/dowenb/")
