@@ -3,8 +3,10 @@ layout: post
 title: Successful collaborative testing sessions
 date: 2023-08-19T23:00:00.000Z
 draft: false
-image: /uploads/pexels-canva-studio-3153201.jpg
-categories: Testing
+image:
+  path: /uploads/pexels-canva-studio-3153201.jpg
+categories:
+  - Testing
 tags:
   - collaboration
   - pair

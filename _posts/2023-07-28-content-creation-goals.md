@@ -2,7 +2,8 @@
 layout: post
 title: Content creation goals
 date: 2023-07-27T23:00:00.000Z
-categories: Announcement
+categories:
+  - Announcement
 tags:
   - behind the scenes
   - planning

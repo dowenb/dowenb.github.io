@@ -2,11 +2,13 @@
 layout: post
 title: What makes up a software stack
 date: '2023-07-28T23:00:00.000Z'
-categories: Testing
+categories:
+  - Testing
 tags:
   - technical
   - full-stack-testing
-image: /uploads/pexels-christina-petsos-11753327.jpg
+image:
+  path: /uploads/pexels-christina-petsos-11753327.jpg
 ---
 
 

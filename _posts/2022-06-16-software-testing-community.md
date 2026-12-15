@@ -5,7 +5,8 @@ layout: post
 title: Software Testing Community
 date: 2022-06-15T23:00:00.000Z
 draft: false
-categories: Community
+categories:
+  - Community
 tags:
   - community
   - testing

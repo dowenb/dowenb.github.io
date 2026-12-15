@@ -3,7 +3,8 @@ layout: post
 title: Testing notes
 date: 2023-08-01T23:00:00.000Z
 draft: false
-image: /uploads/notebook.jpg
+image:
+  path: /uploads/notebook.jpg
 tags:
   - test notes
   - testing

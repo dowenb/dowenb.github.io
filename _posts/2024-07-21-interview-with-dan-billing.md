@@ -3,7 +3,8 @@ layout: post
 title: Interview with Dan Billing
 date: 2024-07-20T23:00:00.000Z
 draft: false
-categories: Tester of The Day
+categories:
+  - Tester of The Day
 ---
 
 ### Tester of The Day Interviews

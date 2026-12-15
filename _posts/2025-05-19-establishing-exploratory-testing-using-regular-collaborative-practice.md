@@ -3,8 +3,10 @@ layout: post
 title: Establishing exploratory testing using regular collaborative practice
 date: '2025-05-18T23:00:00.000Z'
 draft: false
-image: /uploads/introduce explore pairing medical knowledge.png
-categories: Testing
+image:
+  path: /uploads/introduce explore pairing medical knowledge.png
+categories:
+  - Testing
 ---
 
 
