@@ -40,7 +40,6 @@ export default defineConfig({
             type: "string",
             name: "layout",
             label: "Layout",
-            required: true,
             options: [
               {
                 value: 'post',
@@ -63,26 +62,43 @@ export default defineConfig({
             name: "draft",
             label: "Draft",
             type: "boolean",
-            required: true,
             description: "If this is checked the post will not be published",
           },
           {
-            type: "image",
+            type: "object",
             name: "image",
             label: "Hero Image",
+            fields: [
+              {
+                type: "image",
+                name: "path",
+                label: "Image",
+              },
+              {
+                type: "string",
+                name: "alt",
+                label: "Alt text",
+                description: "Describes the image for screen readers, and is shown as its caption",
+              },
+            ],
           },
           {
             type: "string",
             name: "categories",
             label: "Categories",
+            list: true,
             options: [
               {
-                value: 'About ben',
+                value: 'About Ben',
                 label: 'About Ben',
               },
               {
                 value: 'Announcement',
                 label: 'Announcement',
+              },
+              {
+                value: 'Automation',
+                label: 'Automation',
               },
               {
                 value: 'Community',

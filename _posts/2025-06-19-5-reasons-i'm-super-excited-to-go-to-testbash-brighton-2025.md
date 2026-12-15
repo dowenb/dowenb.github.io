@@ -3,8 +3,10 @@ layout: post
 title: 5 Reasons I'm super excited to go to TestBash Brighton 2025
 date: 2025-06-18T23:00:00.000Z
 draft: false
-image: /uploads/PXL_20240911_162308320-EDIT.jpg
-categories: Conferences
+image:
+  path: /uploads/PXL_20240911_162308320-EDIT.jpg
+categories:
+  - Conferences
 tags:
   - TestBash
 ---

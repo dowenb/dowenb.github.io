@@ -3,8 +3,10 @@ layout: post
 title: This Week in Testing
 date: 2023-08-03T23:00:00.000Z
 draft: false
-image: /uploads/this-week-in-testing.PNG
-categories: Community
+image:
+  path: /uploads/this-week-in-testing.PNG
+categories:
+  - Community
 tags:
   - MoT
 ---

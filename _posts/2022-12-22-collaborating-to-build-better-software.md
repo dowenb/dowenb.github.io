@@ -11,7 +11,8 @@ image:
   alt: >-
     Ben dressed as an elf with a santa hat giving his talk at Automation
     Advocates
-category: Testing
+categories:
+  - Testing
 tags: null
 date: '2022-12-23 10:50 +0000'
 ---

@@ -3,8 +3,10 @@ layout: post
 title: How many Yak's have you shaved this week?
 date: 2023-07-31T23:00:00.000Z
 draft: false
-image: /uploads/medium-yak.jpg
-categories: Quality
+image:
+  path: /uploads/medium-yak.jpg
+categories:
+  - Quality
 tags:
   - process
   - agile

@@ -3,12 +3,14 @@ layout: post
 title: 5 ways testing mobile is different from web
 date: 2023-08-08T23:00:00.000Z
 draft: false
-categories: Testing
+categories:
+  - Testing
 tags:
   - specialist
   - web
   - mobile
-image: /uploads/pexels-jessica-lewis-583842.jpg
+image:
+  path: /uploads/pexels-jessica-lewis-583842.jpg
 ---
 
 ## 1 Hardware
