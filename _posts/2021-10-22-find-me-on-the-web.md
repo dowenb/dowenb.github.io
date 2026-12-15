@@ -9,6 +9,7 @@ categories:
   - About Ben
 redirect_from:
   - /find-me-on-the-web/
+last_modified_at: '2023-06-12 19:42:54 +0000'
 ---
 
 Since starting this site and blog, I have expanded my online presence with a number of other sites that I post on. While I should probably consolidate my content in one place, for now let me tell you where else you can find me!
@@ -18,8 +19,6 @@ Since starting this site and blog, I have expanded my online presence with a num
 The home page of my Full Snack Tester website has links to the majority of my social media and projects:
 
 [https://www.fullsnacktester.com/](https://www.fullsnacktester.com/ "https://www.fullsnacktester.com/")
-
-My current Twitter account is also [@fullsnacktester](https://twitter.com/FullSnackTester)
 
 ### Quick summary of other links
 

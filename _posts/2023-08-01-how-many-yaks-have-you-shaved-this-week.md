@@ -8,6 +8,7 @@ categories: Quality
 tags:
   - process
   - agile
+last_modified_at: 2023-07-31T23:00:00.000Z
 ---
 
 A quick bonus post today, I'm enjoying writing long-form posts weekly, but I wanted to sneak in a little one, enjoy.
@@ -29,8 +30,6 @@ So, how many Yaks have you shaved this week? Does it feel like you're always sha
 I'd leave to hear from you, your opinion on Yak Shaving, and what you might do about it.
 
 You can get in touch with me on the socials, start the conversations "[Yakety yak](https://www.youtube.com/watch?v=epCN0f7FTIY)", or don't, it's up to you:
-
-Twitter: [FullSnackTester](https://twitter.com/fullsnacktester)
 
 Blue Sky: [FullSnackTester](https://bsky.app/profile/fullsnacktester.bsky.social)
 

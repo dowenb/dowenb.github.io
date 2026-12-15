@@ -5,6 +5,7 @@ categories:
   - Testing
 redirect_from:
   - /it-works-on-my-machine/
+last_modified_at: '2023-06-12 19:42:54 +0000'
 ---
 
 So, you just found this great bug and it's returned "cannot reproduce", or you have been told "it works on my machine", classic right?
@@ -21,4 +22,4 @@ My suggestion, turn this on its head and consider this for a moment. Time to get
 4. If you can continue to reproduce the issue, can you give the Developer access to your machine or environment? If your remote, can you setup a screen sharing session? At a minimum, it should be easy enough to capture a video of the steps. for this, I use Open Broadcast Software Studio ([https://obsproject.com/download](https://obsproject.com/download) "https://obsproject.com/download")), but many alternatives exist.
 5. If any of these have helped get to the root of the problem and get the bug fixes, try and use them more often in your usual bug reports, and see if you can reduce your "Works on my machine" count.
 
-I hope my thoughts on this are useful, I am really interested to know if you agree, disagree, or even better have additional hints and tips! if you do, please let me know on twitter: [https://twitter.com/fullsnacktester](https://twitter.com/fullsnacktester "https://twitter.com/fullsnacktester")
+I hope my thoughts on this are useful, I am really interested to know if you agree, disagree, or even better have additional hints and tips! if you do, please let me know on LinkedIn: [https://www.linkedin.com/in/dowenb/](https://www.linkedin.com/in/dowenb/ "https://www.linkedin.com/in/dowenb/")

@@ -9,6 +9,7 @@ categories:
   - Testing for Developers
 redirect_from:
   - /testing-for-developers/
+last_modified_at: '2023-06-12 19:42:54 +0000'
 ---
 
 ## Developers can't test and other lies
@@ -56,7 +57,7 @@ For now, you can link back here: [https://www.dowen.me.uk/posts/testing-for-deve
 
 Want to add to the series, help out with ideas or co-author some work? Get in touch!
 
-You can find me [ben@dowen.me.uk](mailto:ben@dowen.me.uk), [@FullSnackTester](https://twitter.com/FullSnackTester "Full Snack Tester on Twitter") on Twitter or [dowenb ](https://www.linkedin.com/in/dowenb/ "Ben Dowen on LinkedIn")on LinkedIn.
+You can find me [ben@dowen.me.uk](mailto:ben@dowen.me.uk) or [dowenb ](https://www.linkedin.com/in/dowenb/ "Ben Dowen on LinkedIn")on LinkedIn.
 
 # Articles
 

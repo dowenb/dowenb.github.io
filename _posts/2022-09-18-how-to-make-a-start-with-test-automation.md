@@ -9,6 +9,7 @@ categories:
   - Automation
 redirect_from:
   - /how-to-make-a-start-with-test-automation/
+last_modified_at: '2023-06-12 19:42:55 +0000'
 ---
 
 Sometimes, people ask me how to make a start in Test Automation, or as you might correctly hear it called automated checks. While there is no one answer, because of course it depends, I can pose some questions for you to ask yourself and point you to some great resources, so lets goooo!
@@ -86,4 +87,4 @@ Want more? There is a great [**post on The Club **](https://club.ministryoftesti
 
 ## Just start
 
-Finally, It's way better to [**start**](https://www.dowen.me.uk/posts/Automation-Just-do-it!/), then spend too much time worrying about where to start. You can also change your mind and try something else later if you don't like where you end up! I'm looking forward to hearing how your automation journey progresses, make sure to hit me up on Twitter, [**@FullsnackTester**](https://twitter.com/FullSnackTester), and let me know!
+Finally, It's way better to [**start**](https://www.dowen.me.uk/posts/Automation-Just-do-it!/), then spend too much time worrying about where to start. You can also change your mind and try something else later if you don't like where you end up! I'm looking forward to hearing how your automation journey progresses, make sure to hit me up on [**LinkedIn**](https://www.linkedin.com/in/dowenb/), and let me know!
