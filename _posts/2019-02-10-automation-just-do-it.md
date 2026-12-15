@@ -5,6 +5,8 @@ categories:
   - Automation
 redirect_from:
   - /Automation-Just-do-it!/
+permalink: "/posts/Automation-Just-do-it!/"
+last_modified_at: '2023-06-12 19:42:54 +0000'
 ---
 
 It can be a daunting task to create an automation strategy, get resources signed off, heir or train automation engineers.

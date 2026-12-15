@@ -9,6 +9,7 @@ categories:
   - Conferences
 tags:
   - TestBash
+permalink: "/posts/5-reasons-i'm-super-excited-to-go-to-testbash-brighton-2025/"
 ---
 
 I'm super excited to be going to [hashtag#TestBash](https://www.linkedin.com/search/results/all/?keywords=%23testbash\&origin=HASH_TAG_FROM_FEED) Brighton UK 2025! For some many reasons:

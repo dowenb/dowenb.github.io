@@ -7,6 +7,8 @@ tags:
   - automation
 redirect_from:
   - /Automated-rest-api-testing-with-python/
+permalink: "/posts/Automated-rest-api-testing-with-python/"
+last_modified_at: '2023-06-12 19:42:54 +0000'
 ---
 
 
