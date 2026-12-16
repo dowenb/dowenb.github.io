@@ -14,7 +14,7 @@ I've worked on modern NodeJS micro-services running high performance event drive
 
 I use a combination of test analysis, automation and tool building and collaborative exploratory testing to support teams to build better software.
 
-I support the testing community, [advocating for software testing](https://youtu.be/lZgtN0d9i4w "Ben talking with Karen Tests Stuff on YouTube"), hosting live events, and speaking at conferences. I was also a TestBash Brighton 2025 Ambassador.
+I support the testing community, [advocating for software testing](https://youtu.be/lZgtN0d9i4w "Ben talking with Karen Tests Stuff on YouTube"), hosting live events, and speaking at conferences. I was also a Ministry of Testing Ambassador in 2025 and 2026.
 
 ## Portfolio
 

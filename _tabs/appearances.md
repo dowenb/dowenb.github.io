@@ -45,9 +45,9 @@ A talk for all levels, sharing practical techniques to understand and show your 
 
 [https://soundcloud.com/qualitysensepodcast/quality-sense-podcast-s5e8-pair-testing-with-ben-dowen](https://soundcloud.com/qualitysensepodcast/quality-sense-podcast-s5e8-pair-testing-with-ben-dowen)
 
-### This Week in Testing
+### This Week in Quality (formerly This Week in Testing)
 
-I [co-hosted this Ministry of Testing event](/posts/this-week-in-testing/) with Simon Tomes in 2023.
+I have hosted and been a guest on this Ministry of Testing show multiple times since 2023, starting with [co-hosting alongside Simon Tomes](/posts/this-week-in-testing/).
 
 ### MoT Podcast - Quality Panel
 
