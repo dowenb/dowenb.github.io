@@ -18,9 +18,7 @@ I support the testing community, [advocating for software testing](https://youtu
 
 ## Portfolio
 
-My portfolio is work in progress, at this time it is a good landing page to my various projects and social media presence. Over time I will develop it further.
-
-[https://www.fullsnacktester.com](https://www.fullsnacktester.com "https://www.fullsnacktester.com")
+My portfolio is at [www.fullsnacktester.com](https://www.fullsnacktester.com). It has the story of [how I tested with people who weren't testers](https://www.fullsnacktester.com/work/ada-health/) at Ada Health, how [Tester of The Day](https://www.fullsnacktester.com/community/) started and why it stopped, and [talks and workshops](https://www.fullsnacktester.com/speaking/) to start with.
 
 ## Software Testing Live
 
