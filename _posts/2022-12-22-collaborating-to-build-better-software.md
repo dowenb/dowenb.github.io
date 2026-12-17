@@ -131,7 +131,7 @@ Resources to learn more about these topics:
 
 * [EXPLORING NON FUNCTIONAL REQUIREMENTS BY FINDING LOW HANGING FRUIT
 ](https://cakehurstryan.com/2022/01/13/exploring-non-functional-requirements-by-finding-low-hanging-fruit/) - by [Callum (Ryan) Akehurst-Ryan](https://www.linkedin.com/in/cakehurstryan/)
-* [Testing Against Acceptance Criteria And Beyond | Interview with Ben Dowen](https://youtu.be/OKCQHOkve-E) - by [Nicola Lindgren](https://www.linkedin.com/in/nicolalindgren/)
+* [Testing Against Acceptance Criteria And Beyond \| Interview with Ben Dowen](https://youtu.be/OKCQHOkve-E) - by [Nicola Lindgren](https://www.linkedin.com/in/nicolalindgren/)
 * [Step by step guide: Testing without requirements little requirements](https://nicolalindgren.com/step-by-step-guide-testing-without-requirements-little-requirements/) - by [Nicola Lindgren](https://www.linkedin.com/in/nicolalindgren/)
 * [A11Y WITH ADY: SIMPLE TESTS FOR ACCESSIBILITY EVERY TESTER SHOULD KNOW](https://www.thebigtesttheory.com/blog/2022/11/5/a11y-with-ady-simple-tests-for-accessibility-every-tester-should-know) - by [Ady Stokes](https://www.linkedin.com/in/a11yadystokes/)
 
