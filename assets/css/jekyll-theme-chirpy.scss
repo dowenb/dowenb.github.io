@@ -75,7 +75,7 @@ h1, h2, h3, h4, h5, .site-title, #sidebar .nav-item, .pagination { font-family: 
   #topbar :focus-visible { outline-color: var(--purple) !important; }
 }
 
-@media (min-width: 768px) and (max-width: 849px) { #topbar-wrapper { margin-inline: -12px; } }   /* out to the edges, past Chirpy's padding */
+@media (min-width: 769px) and (max-width: 849px) { #topbar-wrapper { margin-inline: -12px; } }   /* out to the edges, past Chirpy's padding */
 
 /* Home: Ben peeks over the first card */
 .peek { display: flex; justify-content: space-between; align-items: end; margin-top: 1.5rem; padding-inline: .25rem 2rem; }
