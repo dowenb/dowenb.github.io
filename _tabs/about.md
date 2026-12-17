@@ -4,6 +4,8 @@ icon: fas fa-info-circle
 order: 4
 ---
 
+![Cartoon of Ben at a desk with a typewriter, while a black and white cat watches from a stack of books](/assets/img/writing.svg){: .scene width="720" height="380" }
+
 I am currently a Lead Quality Engineer at [Mimica Automation](https://www.mimica.ai).
 
 I started my adventure into software testing and exploring quality in 2012. Since then I have developed a keen sense of [what quality means to me](https://www.dowen.me.uk/posts/what-does-quality-mean-to-me/ "What quality means to me"), and [reflected on my various roles](https://www.dowen.me.uk/posts/when-is-a-tester-not-a-tester/ "When is a software tester not a software tester").

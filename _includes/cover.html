@@ -1,0 +1,15 @@
+{%- comment -%} The cartoon for a post's category. Testing has three, shared out by date. {%- endcomment -%}
+{%- assign category = include.post.categories | first -%}
+{%- case category -%}
+{%- when 'Quality' -%}{%- assign cover = 'quality' -%}
+{%- when 'Community' -%}{%- assign cover = 'community' -%}
+{%- when 'Testing for Developers' -%}{%- assign cover = 'developers' -%}
+{%- when 'Tester of The Day' -%}{%- assign cover = 'tester-of-the-day' -%}
+{%- when 'How to' -%}{%- assign cover = 'how-to' -%}
+{%- when 'Automation' -%}{%- assign cover = 'automation' -%}
+{%- when 'Announcement' -%}{%- assign cover = 'announcement' -%}
+{%- when 'About Ben' -%}{%- assign cover = 'about' -%}
+{%- when 'Conferences' -%}{%- assign cover = 'conferences' -%}
+{%- else -%}{%- assign day = include.post.date | date: '%-j' | plus: 0 | modulo: 3 | plus: 1 -%}{%- assign cover = 'testing-' | append: day -%}
+{%- endcase -%}
+/assets/img/covers/{{ cover }}.svg

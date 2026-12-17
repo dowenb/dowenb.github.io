@@ -4,6 +4,8 @@ icon: fas fa-microphone
 order: 5
 ---
 
+![Cartoon of Ben on stage, presenting a slide of rising steps](/assets/img/speaking.svg){: .scene width="720" height="380" }
+
 I speak at conferences, host live testing events, and have appeared as a guest on a number of podcasts, panel discussions and YouTube.
 
 ## Software Testing Live
