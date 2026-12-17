@@ -1,0 +1,155 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}',
+  $font-family-base: (system-ui, sans-serif),
+  $font-family-heading: ('Trebuchet MS', Verdana, sans-serif)
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* The portfolio's colours and shapes, on top of Chirpy. :root:root outranks Chirpy's own colours. */
+@mixin dark {
+  --page: #24123F; --ink: #FFF4DC; --soft: #CDBFDD; --link: #FFB703; --tint: #34204F; --card: #2E1A4A;
+}
+
+:root:root {
+  --yellow: #FFB703; --purple: #24123F; --cream: #FFF4DC; --crisp: #FFE08A;
+  --page: #fff; --ink: #24123F; --soft: #5A4A73; --link: #D62839; --tint: #FFF4DC; --card: #fff;
+
+  --main-bg: var(--page); --main-border-color: var(--ink); --img-bg: none;
+  --text-color: var(--ink); --text-muted-color: var(--soft); --text-muted-highlight-color: var(--ink); --heading-color: var(--ink); --label-color: var(--ink);
+  --link-color: var(--link); --link-underline-color: var(--link);
+  --blockquote-border-color: var(--yellow); --blockquote-text-color: var(--ink);
+  --button-bg: var(--page); --btn-border-color: var(--ink); --btn-backtotop-color: var(--ink); --btn-backtotop-border-color: var(--ink);
+  --btn-patinator-text-color: var(--ink); --btn-paginator-hover-color: var(--yellow);
+
+  --topbar-bg: var(--page); --topbar-text-color: var(--ink); --search-border-color: var(--ink); --search-icon-color: var(--ink); --search-tag-bg: var(--tint); --input-focus-border-color: var(--link);
+
+  --sidebar-bg: var(--yellow); --sidebar-border-color: var(--purple); --sidebar-muted-color: var(--purple); --sidebar-active-color: var(--cream); --sidebar-hover-bg: var(--purple);
+  --sidebar-btn-bg: transparent; --sidebar-btn-color: var(--purple); --site-title-color: var(--purple); --site-subtitle-color: var(--purple); --avatar-border-color: transparent;
+
+  --btn-share-color: var(--soft); --btn-share-hover-color: var(--link); --card-bg: var(--card); --card-hover-bg: var(--tint); --card-header-bg: var(--tint); --card-shadow: none; --post-list-text-color: var(--soft);
+  --tag-border: var(--ink); --tag-hover: var(--yellow); --tag-shadow: transparent; --toc-highlight: var(--link); --toc-popup-border-color: var(--ink);
+  --categories-border: var(--ink); --categories-hover-bg: var(--yellow); --categories-icon-hover-color: var(--purple);
+  --timeline-color: var(--yellow); --timeline-node-bg: var(--link); --timeline-year-dot-color: var(--page);
+  --highlight-bg-color: var(--tint); --inline-code-bg: var(--tint); --language-border-color: transparent; --tb-odd-bg: var(--tint); --tb-border-color: var(--soft);
+  --code-header-text-color: var(--soft); --code-header-icon-color: var(--soft); --highlight-lineno-color: var(--soft); --highlighter-rouge-color: var(--ink);
+}
+:root:root[data-bs-theme=dark] { @include dark; }
+@media (prefers-color-scheme: dark) { :root:root:not([data-bs-theme]) { @include dark; } }
+
+h1, h2, h3, h4, h5, .site-title, #sidebar .nav-item, .pagination { font-family: 'Trebuchet MS', Verdana, sans-serif !important; font-weight: 700 !important; }
+:focus-visible { outline: 3px solid var(--link) !important; outline-offset: 3px; }
+
+#search:has(input:focus-visible) { outline: 3px solid var(--link); outline-offset: 2px; }
+#search input:focus-visible { outline: none !important; }
+
+/* Sidebar */
+#sidebar { border-right: 10px solid var(--ink); }
+#sidebar :focus-visible { outline-color: var(--purple) !important; }
+#sidebar #avatar { width: 8rem; height: 8rem; }
+#sidebar #avatar img { width: 100%; height: 100%; }
+#sidebar > nav { padding-top: 1.25rem; }
+#sidebar .site-title { font-size: 1.7rem; letter-spacing: -.01em; }
+#sidebar a.site-title { color: var(--purple) !important; }
+#sidebar .site-subtitle { font-style: normal !important; }
+#sidebar ul li.nav-item a.nav-link { color: var(--purple); }
+#sidebar ul li.nav-item a.nav-link :is(i, span) { color: inherit; opacity: 1; }
+#sidebar ul li.nav-item.active a.nav-link, #sidebar ul li.nav-item a.nav-link:hover { background: var(--purple); color: var(--cream); opacity: 1; }
+#sidebar .sidebar-bottom a { background: none; color: var(--purple); }
+#sidebar .sidebar-bottom a:hover { background: var(--purple); color: var(--cream); }
+
+/* The bar across the top on phones and tablets */
+@media (max-width: 849px) {
+  #topbar-wrapper { border-bottom: 6px solid var(--ink); background: var(--yellow); }
+  #topbar-title, #topbar .btn, #topbar .btn i { color: var(--purple) !important; }
+  #topbar-title { font-family: 'Trebuchet MS', Verdana, sans-serif; }
+  #topbar #search { background: var(--page); }
+  #topbar :focus-visible { outline-color: var(--purple) !important; }
+}
+
+@media (min-width: 769px) and (max-width: 849px) { #topbar-wrapper { margin-inline: -12px; } }   /* out to the edges, past Chirpy's padding */
+
+/* Home: Ben peeks over the first card */
+.peek { display: flex; justify-content: space-between; align-items: end; margin-top: 1.5rem; padding-inline: .25rem 2rem; }
+.peek h1 { margin: 0 0 1rem; font-size: 2.4rem; letter-spacing: -.015em; }
+.peek div { flex: none; width: 11rem; aspect-ratio: 260 / 170; background: url('{{ "/assets/img/peek.svg" | relative_url }}') center bottom / contain no-repeat; }
+#post-list { margin-top: 0; }
+#post-list .card-wrapper.card { overflow: hidden; border: 5px solid var(--ink); border-radius: 14px; background: var(--card-bg); }
+#post-list .card-wrapper:not(:last-child) { margin-bottom: 1.5rem; }
+#post-list .card-wrapper::before, #post-list .card-wrapper a::before { display: none; }
+#post-list .card .card-title { font-size: 1.4rem; line-height: 1.2; }
+#post-list .card:is(:hover, :focus-within) .card-title { text-decoration: underline 2px; text-underline-offset: .18em; }
+#post-list .card:has(:focus-visible) { outline: 3px solid var(--link); outline-offset: 3px; }
+#post-list .card .post-preview { min-height: 13.5rem; color: inherit; }
+#post-list .preview-img, #post-list .preview-img img { aspect-ratio: auto; height: 100%; border-radius: 0 !important; object-fit: cover; }
+@media (min-width: 768px) { #post-list .col-md-5 { border-left: 5px solid var(--ink); } }
+@media (max-width: 767px) {
+  #post-list .col-md-5 { border-bottom: 5px solid var(--ink); }
+  #post-list .preview-img { aspect-ratio: 40 / 21; }
+  .peek { padding-right: 1rem; }
+  .peek h1 { font-size: 1.8rem; }
+  .peek div { width: 8rem; }
+}
+
+/* Posts and pages */
+@media (max-width: 849px) { h1.dynamic-title { display: block; position: absolute; overflow: hidden; width: 1px; height: 1px; clip-path: inset(50%); } }   /* the top bar shows it */
+article > header h1 { font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.12; letter-spacing: -.015em; }
+article > header .post-desc { font-weight: 400 !important; }
+.hero { float: right; width: 12.5rem; aspect-ratio: 40 / 23; margin: .35rem 0 .75rem 1.5rem; border: 5px solid var(--ink); border-radius: 14px; background: center / cover; }
+@media (max-width: 767px) {
+  .hero { width: 6.5rem; margin-left: .75rem; border-width: 4px; }
+  .hero + h1 { font-size: 1.65rem; }
+}
+article header .preview-img { overflow: hidden; border: 5px solid var(--ink); border-radius: 14px !important; }
+article header .preview-img img { border-radius: 0 !important; }
+article header .photo .preview-img { aspect-ratio: 3 / 1; }
+article header .photo .preview-img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
+.content img.scene { display: block; box-sizing: border-box; width: 100%; height: auto; border: 5px solid var(--ink); border-radius: 14px !important; }
+article .content { font-size: 1.1rem; }
+article .content iframe { max-width: 100%; }
+article .content a:not(.img-link, .popup, .anchor) { border-bottom: 0; color: var(--link); text-decoration: underline; text-underline-offset: .18em; }
+blockquote { border-left-width: 6px !important; }
+.post-navigation .btn[aria-label^=Older]::before { content: 'Older'; }
+.post-navigation .btn[aria-label^=Newer]::before { content: 'Newer'; }
+
+/* Tags, lists and the side panel */
+.post-tag { border: 2px solid var(--ink) !important; color: var(--ink) !important; }
+.post-tag:hover { background: var(--yellow) !important; color: var(--purple) !important; }
+.access > section, #toc-wrapper { border-left: 5px solid var(--yellow) !important; }
+.page-item:is(.active, :hover) .page-link { color: var(--purple) !important; }
+#related-posts .card, .post-navigation .btn, .categories.card { border: 4px solid var(--ink) !important; background: var(--card-bg); }
+.categories.card .card-header { background: var(--tint); }
+#archives ul li:nth-child(odd) { background: linear-gradient(to left, transparent, var(--tint)) !important; }
+footer { border-top-width: 5px !important; }
+
+/* The dark mode switch: a whole crisp for light, a bitten one for dark. The same one as on the portfolio. */
+.crisp { width: 2.75rem; height: 2.75rem; padding: .25rem; border: 0; background: none; cursor: pointer; }
+.crisp svg { display: block; overflow: visible; transition: rotate .15s; }
+.crisp:hover svg { rotate: -12deg; }
+.crisp .whole { transform-origin: 24px 24px; }
+.crisp .edge { fill: var(--purple); }
+.crisp .crunch { fill: var(--crisp); }
+.crisp .ridges { fill: none; stroke: var(--yellow); stroke-width: 2.5; stroke-linecap: round; }
+.crisp .crumbs { fill: var(--crisp); stroke: var(--purple); stroke-width: 1; opacity: 0; }
+.crisp .bite { transform: translate(21px, -21px); }
+html[data-bs-theme=dark] .crisp .bite { transform: none; }
+/* Going dark takes three bites. Going light gets a fresh crisp. */
+html[data-bs-theme=dark] .crisp.used .bite { transition: transform .54s steps(3); }
+html[data-bs-theme=dark] .crisp.used .whole { animation: chomp .18s 3; }
+html[data-bs-theme=dark] .crisp.used .crumbs { animation: crumbs .6s .36s ease-in; }
+html[data-bs-theme=light] .crisp.used .whole { animation: fresh .45s ease-out; }
+@keyframes chomp { 50% { transform: translate(-2px, 2px) rotate(-7deg); } }
+@keyframes crumbs { from { opacity: 1; } 70% { opacity: 1; } to { opacity: 0; transform: translateY(26px); } }
+@keyframes fresh { from { opacity: 0; transform: translateY(-22px) rotate(-120deg); } 65% { opacity: 1; transform: translateY(3px) rotate(8deg); } }
+
+/* It needs JavaScript, and so does the attribute */
+html:not([data-bs-theme]) :is(.crisp, .crisp + .icon-border) { display: none; }
+@media (prefers-reduced-motion: reduce) { .crisp * { transition: none !important; animation: none !important; } }

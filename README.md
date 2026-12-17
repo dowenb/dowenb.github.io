@@ -1,46 +1,34 @@
-# Chirpy Starter [![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)](https://rubygems.org/gems/jekyll-theme-chirpy) [![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+# dowen.me.uk
 
-When installing the [**Chirpy**][chirpy] theme through [RubyGems.org][gem], Jekyll can only read files in the folders `_includes`, `_layout`, `_sass` and `assets`, as well as a small part of options of the `_config.yml` file from the theme's gem. If you have ever installed this theme gem, you can use the command `bundle info --path jekyll-theme-chirpy` to locate these files.
+Ben Dowen's blog at [www.dowen.me.uk](https://www.dowen.me.uk). It's built with [Jekyll](https://jekyllrb.com) and the [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) theme, edited with [TinaCMS](https://tina.io), and published by GitHub Pages when a change is merged to `main`.
 
-The Jekyll organization claims that this is to leave the ball in the user’s court, but this also results in users not being able to enjoy the out-of-the-box experience when using feature-rich themes.
-
-To fully use all the features of **Chirpy**, you need to copy the other critical files from the theme's gem to your Jekyll site. The following is a list of targets:
-
-```shell
-.
-├── _config.yml
-├── _data
-├── _plugins
-├── _tabs
-└── index.html
-```
-
-In order to save your time, and to prevent you from missing some files when copying, we extract those files/configurations of the latest version of the **Chirpy** theme and the [CD][CD] workflow to here, so that you can start writing in minutes.
-
-## Prerequisites
-
-Follow the instructions in the [Jekyll Docs](https://jekyllrb.com/docs/installation/) to complete the installation of `Ruby`, `RubyGems`, `Jekyll` and `Bundler`.
-
-## Installation
-
-[**Use this template**][use-template] to generate a brand new repository and name it `<GH_USERNAME>.github.io`, where `GH_USERNAME` represents your GitHub username.
-
-Then clone it to your local machine and run:
+## Run it
 
 ```
-$ bundle
+bundle install
+bundle exec jekyll serve
 ```
 
-## Usage
+## How it looks
 
-Please see the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy#documentation).
+The colours, cartoons and crisp dark mode switch match [www.fullsnacktester.com](https://www.fullsnacktester.com).
 
-## License
+| To change | Edit |
+| --- | --- |
+| Colours and shapes | `assets/css/jekyll-theme-chirpy.scss` |
+| Which cartoon a category gets | `_includes/cover.html` |
+| The cartoons and avatar | `tools/draw.py`, then run `python3 tools/draw.py` |
+| Stock photos hidden behind a cartoon | the `stock` list in `_layouts/post.html` |
 
-This work is published under [MIT][mit] License.
+Every card on the home page shows its category's cartoon. A post's hero image is shown inside the post, unless it's in the `stock` list. A new category gets one of the Testing cartoons until it has its own.
 
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[use-template]: https://github.com/cotes2020/chirpy-starter/generate
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+## Updating Chirpy
+
+These files are copies of Chirpy 7.6.0's with small changes. Compare them with the new version when you update the theme:
+
+- `_includes/head.html`: allows pinch to zoom, no web fonts, yellow browser bar
+- `_includes/sidebar.html`: the crisp switch and the portfolio link
+- `_layouts/home.html`: cartoons on the cards, and Ben peeking over them
+- `_layouts/post.html`: the cartoon beside the title
+
+`_plugins/accessible-names.rb` changes the finished pages, so check that its patterns still match too.

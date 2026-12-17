@@ -71,7 +71,10 @@ theme_mode:  # [light|dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: /uploads/avatar.png
+avatar: /assets/img/avatar.svg
+
+# the picture shown when a page without its own is shared
+social_preview_image: /assets/img/share.png
 
 # boolean type, the global switch for ToC in posts.
 toc: true
