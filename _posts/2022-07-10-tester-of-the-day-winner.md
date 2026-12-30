@@ -10,7 +10,9 @@ redirect_from:
   - /tester-of-the-day-winner/
 ---
 
-So, you've just found out you've won [#TesterOfTheDay](https://www.testeroftheday.com/)? Congratulations!
+**Update:** I stopped running Tester of The Day in December 2022, so the forms are now closed. The winners are still up for [2020](https://2020.fullsnacktester.com/), [2021](https://2021.fullsnacktester.com/) and [2022](https://2022.fullsnacktester.com/).
+
+So, you've just found out you've won [#TesterOfTheDay](https://www.fullsnacktester.com/community/)? Congratulations!
 
 ![](/uploads/pexels-nataliya-vaitkevich-6532373-1.jpg)
 
@@ -22,14 +24,14 @@ It means someone has recognised your contribution to the world of Software Testi
 
 Your win will have been announced on Twitter and LinkedIn using the hashtag #TesterOfTheDay. On Twitter these are re-tweeted by [@TesterOfTheDay](https://twitter.com/TesterOfTheDay) bot.
 
-You will also be entered into the Testing Hall of Fame website, at [https://www.testeroftheday.com/](https://www.testeroftheday.com/ "https://www.testeroftheday.com/").
+You will also be entered into the Testing Hall of Fame website, at [https://2022.fullsnacktester.com/](https://2022.fullsnacktester.com/ "https://2022.fullsnacktester.com/").
 
 ## What do do next?
 
 Bask in the glory of victory! After that there are two excellent, and optional things you can do!
 
-1. Complete [this form](https://testeroftheday.com/forms/interview), to take part in the Winners Interviews series. If you do so, your interview will appear on [https://interviews.testeroftheday.com/](https://interviews.testeroftheday.com/ "https://interviews.testeroftheday.com/"), alongside interviews with other winners.
-2. Next, if you know another excellent human being who deserves to win, nominate them! Simply [fill out this form](https://testeroftheday.com/forms/nominate), or [find out more here.](https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/)
+1. Complete the form (now closed), to take part in the Winners Interviews series. If you do so, your interview will appear on [https://interviews.fullsnacktester.com/](https://interviews.fullsnacktester.com/ "https://interviews.fullsnacktester.com/"), alongside interviews with other winners.
+2. Next, if you know another excellent human being who deserves to win, nominate them! Simply fill out the form (now closed), or [find out more here.](https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/)
 
 ## Not won yet?
 
