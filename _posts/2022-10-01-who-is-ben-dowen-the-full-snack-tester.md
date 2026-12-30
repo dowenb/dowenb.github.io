@@ -20,7 +20,7 @@ Find out a bit more about Ben Dowen, the Full Snack Tester.
 
 I celebrate those who contribute to the craft and community of software testing. I encourage a collaborative, whole team approach to testing and strongly believe everyone involved in building software should contribute to testing it.
 
-One of the ways I do this, is by running [Tester of The Day](https://testeroftheday.com/ "Tester of The Day"), a regular celebration of people who contribute to the craft and community of Software Testing. You don't need to be in a testing role to win Tester of The Day! Indeed many winners in the hall of fame hold roles in development and product areas.
+One of the ways I do this, is by running [Tester of The Day](https://www.fullsnacktester.com/community/ "Tester of The Day"), a regular celebration of people who contribute to the craft and community of Software Testing. You don't need to be in a testing role to win Tester of The Day! Indeed many winners in the hall of fame hold roles in development and product areas.
 
 You can find out more about Software Testing communities [here](https://www.dowen.me.uk/posts/software-testing-community/).
 

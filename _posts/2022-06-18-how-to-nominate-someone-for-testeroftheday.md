@@ -10,11 +10,13 @@ redirect_from:
   - /how-to-nominate-someone-for-testeroftheday/
 ---
 
-[Tester of The Day](https://www.testeroftheday.com/) is a daily celebration of the excellent contributions made to the [testing community](https://www.dowen.me.uk/posts/interviews-with-testers/). Winners are announced on Twitter and LinkedIn using the hash-tag #TesterOfTheday. On Twitter the [@TesterOfTheDay](https://twitter.com/testeroftheday) bot also re-tweets that hashtag.
+**Update:** I stopped running Tester of The Day in December 2022, so the forms are now closed. The winners are still up for [2020](https://2020.fullsnacktester.com/), [2021](https://2021.fullsnacktester.com/) and [2022](https://2022.fullsnacktester.com/).
 
-Winners are also listed on the Tester of The Day website, in the [Testers Hall of Fame](https://www.testeroftheday.com/)!
+[Tester of The Day](https://www.fullsnacktester.com/community/) is a daily celebration of the excellent contributions made to the [testing community](https://www.dowen.me.uk/posts/interviews-with-testers/). Winners are announced on Twitter and LinkedIn using the hash-tag #TesterOfTheday. On Twitter the [@TesterOfTheDay](https://twitter.com/testeroftheday) bot also re-tweets that hashtag.
 
-Started in 2020, the award is now in the 3rd year. You can view the complete 2020 and 2021 hall of fames at [https://2020.testeroftheday.com/](https://2020.testeroftheday.com/ "https://2020.testeroftheday.com/") and [https://2021.testeroftheday.com/](https://2021.testeroftheday.com/ "https://2021.testeroftheday.com/").
+Winners are also listed on the Tester of The Day website, in the [Testers Hall of Fame](https://2022.fullsnacktester.com/)!
+
+Started in 2020, the award is now in the 3rd year. You can view the complete 2020 and 2021 hall of fames at [https://2020.fullsnacktester.com/](https://2020.fullsnacktester.com/ "https://2020.fullsnacktester.com/") and [https://2021.fullsnacktester.com/](https://2021.fullsnacktester.com/ "https://2021.fullsnacktester.com/").
 
 ![](/uploads/hall-of-fame-header-2022-44a83f12.png)
 
@@ -34,8 +36,4 @@ Note, if the nomination text is too long, it will be truncated on Twitter, I wil
 
 ## Fill out the form
 
-The key form to make a nomination can be found here:
-
-[https://testeroftheday.com/forms/nominate](https://testeroftheday.com/forms/nominate "https://testeroftheday.com/forms/nominate")
-
-Please fill out all the fields you can, including your own details so I can credit you for your nomination!
+The nomination form is now closed.
