@@ -21,11 +21,11 @@ The list is ordered alphabetically by URL and is otherwise an unordered list.
 
 * [http://agiletester.ca/blog](http://agiletester.ca/blog "http://agiletester.ca/blog") - [**Janet Gregory**](https://twitter.com/janetgregoryca) and [**Lisa Crispin**](https://twitter.com/lisacrispin)
 * [http://agiletestingfellow.com/blog](http://agiletestingfellow.com/blog "http://agiletestingfellow.com/blog") - [**Janet Gregory**](https://twitter.com/janetgregoryca) and [**Lisa Crispin**](https://twitter.com/lisacrispin)
-*  [http://lisacrisin.com](http://lisacrispin.com "http://lisacrispin.com") - [**Lisa Crispin**](https://twitter.com/lisacrispin)
+*  [http://lisacrispin.com](http://lisacrispin.com "http://lisacrispin.com") - [**Lisa Crispin**](https://twitter.com/lisacrispin)
 * [http://www.eliasnogueira.com/](http://www.eliasnogueira.com/ "http://www.eliasnogueira.com/") - [**Elias Nogueira**](https://twitter.com/eliasnogueira)
 * [https://adventuresinqa.com/](https://adventuresinqa.com/ "https://adventuresinqa.com/") - [**Daniel Knott**](https://twitter.com/dnlkntt)
 * [https://agile-and-testing.chriss-baumann.de/](https://agile-and-testing.chriss-baumann.de/ "https://agile-and-testing.chriss-baumann.de/") - [**Christian Baumann**](https://twitter.com/chrissbaumann)
-*  [https://automationpnda.com/](https://automationpanda.com/ "https://automationpanda.com/") - [**Pandy Knight**](https://twitter.com/AutomationPanda)
+*  [https://automationpanda.com/](https://automationpanda.com/ "https://automationpanda.com/") - [**Pandy Knight**](https://twitter.com/AutomationPanda)
 * [https://bjtestingtalks.wordpress.com/](https://bjtestingtalks.wordpress.com/ "https://bjtestingtalks.wordpress.com/") - [**Balaji Santhanagopalan**](https://www.linkedin.com/in/balaji-santhanagopalan-82a63a108/)
 * [https://callumakehurstryansblog.wordpress.com/](https://callumakehurstryansblog.wordpress.com/ "https://callumakehurstryansblog.wordpress.com/") - [**Callum Akehurst-Ryan**](https://twitter.com/CAkehurstRyan)
 * [https://cristianomcunha.com/](https://cristianomcunha.com/ "https://cristianomcunha.com/") - [**Cristiano Cunha**](https://twitter.com/Melioth)

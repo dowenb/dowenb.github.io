@@ -18,11 +18,11 @@ However it happened, Software Testing isn't normally your job, but here you are,
 
 ## Don't panic
 
-The first thing I'm here to tell you, is don't panic! I can't promise everything will be OK, but I can reassure you that you're not the first, and won't be the last person to get this request. And I hope I can give you enough pointers here so you can make a fair job of it. How knows, you maybe even enjoy it.
+The first thing I'm here to tell you, is don't panic! I can't promise everything will be OK, but I can reassure you that you're not the first, and won't be the last person to get this request. And I hope I can give you enough pointers here so you can make a fair job of it. Who knows, you may even enjoy it.
 
 ## Why test software
 
-I recently contributed, via Twitter, to a Blog post by James Tomas [Why do they test software](https://qahiccupps.blogspot.com/2022/03/why-do-they-test-software.html). If you want some inspiration on why you might want to test software, beyond having been asked to, I suggest you check it out.
+I recently contributed, via Twitter, to a Blog post by James Thomas [Why do they test software](https://qahiccupps.blogspot.com/2022/03/why-do-they-test-software.html). If you want some inspiration on why you might want to test software, beyond having been asked to, I suggest you check it out.
 
 You might also want to consider some definitions of Software Quality, here are a few links that can help you do that:
 
@@ -33,12 +33,12 @@ You might also want to consider some definitions of Software Quality, here are a
 
 ## Where to start
 
-### Start to figure your scope and context
+### Start to figure out your scope and context
 
 It can be overwhelming starting to test software if you haven't done it before. One great thing to do early on is to start mapping out your context and understand the scope of what you're being asked to do.
-Scope is another what if saying, what is and isn't included. It is a very different prospect if you are being asked to test a single new feature, or assess the suitability of an entire application or hosted solution.
+Scope is another way of saying, what is and isn't included. It is a very different prospect if you are being asked to test a single new feature, or assess the suitability of an entire application or hosted solution.
 
-If the scope of what you are being asked to do isn't clear, start by making some assumptions and then check these against whomever passed you on this work.
+If the scope of what you are being asked to do isn't clear, start by making some assumptions and then check these against whoever passed this work on to you.
 
 **You can ask things like:**
 
@@ -82,8 +82,8 @@ So our first task is going broad, what could we test? For this, I like to do a n
 * Speak to people involved in the software project. If you can, speak to the Developers, or the Vendor.
   * Why do they need the new product/feature, what problem is it solving?
   * What is keeping people up at night, what are they worried might go wrong?
-  * How people imagine the system/product/feature will typically be used?
-  * Who is expected to be using the system, if you can speak to these people ask them how they hope to use it?
+  * How do people imagine the system/product/feature will typically be used?
+  * Who is expected to be using the system? If you can speak to these people, ask them how they hope to use it?
   * When do they expect to be using it?
 * Then I like to use a mind map to capture the answers
   * To go one step further, for each node in the mind map, start asking "What if?" and record additional questions to be answered
@@ -95,15 +95,15 @@ There are many free and paid tools to help build Mind Maps. [Miro](https://miro.
 
 A [Risk Based Testing](https://www.guru99.com/risk-based-testing.html) approach can be very useful, and it is about understanding what might go wrong, how likely it is to go wrong and what impact it will have if it does go wrong.
 
-If you followed the steps above, you have a mind map of some things you could test. Have a think what the impact would be if you found a defect in one of the areas you identified? What impact would it have?
+If you followed the steps above, you have a mind map of some things you could test. Have a think, what would the impact be if you found a defect in one of the areas you identified?
 
-As well as identifying those things that higher impact if they go wrong, also consider how easy or even possible it will be to test. Try and choose something that would be bad if it went wrong, and you have a fair chance of being able to do!
+As well as identifying those things that have a higher impact if they go wrong, also consider how easy or even possible it will be to test. Try and choose something that would be bad if it went wrong, and you have a fair chance of being able to do!
 
 ## Do some testing
 
 You may be asking by now, [what do tests look like](https://www.ministryoftesting.com/dojo/lessons/what-do-tests-look-like)? And the answer, of course, is it depends.
 
-There are many different types of tests, the mainly fit into two basic categories:
+There are many different types of tests, they mainly fit into two basic categories:
 
 * Checks for what we know to expect
 * Investigations to learn
@@ -113,19 +113,19 @@ Test Cases, also known as Test Scripts, fit into the Checks category. While thes
 * Pre-conditions, the system state before the test starts
 * Steps to be carried out
 * Expected results, the desired system state after the test is done
-* Actual result, the observed sate of the system after the test is done
+* Actual result, the observed state of the system after the test is done
 
-You make hear these called different things. In the world of Unit Testing, there is the pattern [Arrange, Act, Assert](https://docs.microsoft.com/en-us/visualstudio/test/unit-test-basics?view=vs-2022#write-your-tests) and in [Behavior Driven Development (BDD)](https://cucumber.io/docs/bdd/) there is the Given, When, Then pattern.
+You may hear these called different things. In the world of Unit Testing, there is the pattern [Arrange, Act, Assert](https://docs.microsoft.com/en-us/visualstudio/test/unit-test-basics?view=vs-2022#write-your-tests) and in [Behaviour Driven Development (BDD)](https://cucumber.io/docs/bdd/) there is the Given, When, Then pattern.
 
-In a typical check the actual result is recorded and compared against the expected result, and if the two fail to match the test fails. In some cases instead of an exact match, a test might check the actual result is similar to the expectation, or close enough to be acceptable. A check that expects a numerical result may accept values within a range, or one that is equal or lower then the expectation.
+In a typical check the actual result is recorded and compared against the expected result, and if the two fail to match the test fails. In some cases instead of an exact match, a test might check the actual result is similar to the expectation, or close enough to be acceptable. A check that expects a numerical result may accept values within a range, or one that is equal or lower than the expectation.
 
 Investigative testing can take different forms, typically [Exploratory Testing](https://callumakehurstryansblog.wordpress.com/2021/09/17/ask-me-anything-exploratory-testing/). In Exploratory Testing we are investigating to learn answers to questions where we don't have explicit expectations or a pre-defined set of steps to follow. This doesn't mean Exploratory Testing is chaotic or unstructured, [Exploratory Testing is not Ad-Hoc Testing](https://callumakehurstryansblog.wordpress.com/2021/11/02/why-adhoc-testing-is-not-exploratory-testing/). Learn more about [How to Explore with Intent - Exploratory Testing Self-Management](https://www.ministryoftesting.com/dojo/lessons/how-to-explore-with-intent-exploratory-testing-self-management).
 
 ### Take notes
 
-Taking testing notes is a skill, and one worth practicing and learning more about. It is a great start to make notes for yourself, to document what you did for future reference, and help you answer questions when people ask you what you covered in your testing.
+Taking testing notes is a skill, and one worth practising and learning more about. It is a great start to make notes for yourself, to document what you did for future reference, and help you answer questions when people ask you what you covered in your testing.
 
-For exploratory sessions, where you are not looking at "pass / fail" but instead doing investigative testing to discover information, notes are even more important, because they will form  part of the communication back to the team, or others in the project.
+For exploratory sessions, where you are not looking at "pass / fail" but instead doing investigative testing to discover information, notes are even more important, because they will form part of the communication back to the team, or others in the project.
 
 For taking notes of exploration, I like to use a very simple template:
 
@@ -133,7 +133,7 @@ For taking notes of exploration, I like to use a very simple template:
 
 **Mission**
 
-What was the intention of this testing session. You could put a charter here, like "Explore <target>, using <resources> to discover <information>", but equally you could use any format that makes sense for you. This is simply your statement of intent.
+What was the intention of this testing session? You could put a charter here, like "Explore <target>, using <resources> to discover <information>", but equally you could use any format that makes sense for you. This is simply your statement of intent.
 
 **Summary**
 
@@ -144,13 +144,13 @@ What was the intention of this testing session. You could put a charter here, li
 
 **Notes**
 
-Free form notes, that includes thoughts, questions, answers, things you did and found.
+Free form notes, that include thoughts, questions, answers, things you did and found.
 
 I also like to capture snippets of log messages, any commands I typed, screenshots of things I found interesting.
 
 ***
 
-You can read more about testing notes, and other more structure templates like Session Based Testing:
+You can read more about testing notes, and other more structured templates like Session Based Testing:
 
 * [Notes on notes, James Thomas](https://qahiccupps.blogspot.com/2022/04/notes-on-testing-notes.html)
 * [Testing IRL - Session Based Test Management, Cassandra H. Leung](https://www.cassandrahl.com/blog/how-to-document-testing-with-sbtm-testing-irl-part-2/)
@@ -167,7 +167,7 @@ If you can resist the pressure to make this choice alone, instead focus on gathe
 
 There are many myths, legends and misconceptions about Software Testing. Don't fall for it!
 
-Here are some great place to go for some myth busting:
+Here are some great places to go for some myth busting:
 
 * [Ten Misconceptions About Software Testing - That Non-Testers Share, Kate Paulk]()
 
@@ -195,9 +195,9 @@ The answer for this is, again, tricky but you can consider a few things:
 * Is there a good way to know if the change has been successfully received by users?
   * Monitoring of the system
   * Feedback loop with real users
-* Can you roll back the change, or or get it fixed quickly, if there is a problem?
+* Can you roll back the change, or get it fixed quickly, if there is a problem?
 
-Finally I will mention, testing is never really _done_, until the system you are testing is used for the last time by it's last user. But what is important, is are you done testing for now, enough to give it to the users to start using?
+Finally I will mention, testing is never really _done_, until the system you are testing is used for the last time by its last user. But what is important, is are you done testing for now, enough to give it to the users to start using?
 
 ### When is testing done, done?
 
@@ -208,11 +208,11 @@ I like the way Callum talks about being done, in his Exploratory Testing AMA, an
 
 Of course, you may have a time-box or a deadline for testing a feature. In this case, you may need to set expectations, communicate what you would like to do, and how much you might expect to do within the time available.
 
-This can be especially tricky if you're also holding down a different role, and testing is just yet another task with urgent priority. Be kind to yourself, learn what you can and work with others make the choice to finish.
+This can be especially tricky if you're also holding down a different role, and testing is just yet another task with urgent priority. Be kind to yourself, learn what you can and work with others to make the choice to finish.
 
 ## Other unanswered questions for another day
 
-I'm confident, because I've had good feedback (Thanks sis!) that this won't answer all your questions. And I appreciate, I may of gone way too deep in some areas if you truly are jumping in for the first time, or in a non-testing role.
+I'm confident, because I've had good feedback (Thanks sis!) that this won't answer all your questions. And I appreciate, I may have gone way too deep in some areas if you truly are jumping in for the first time, or in a non-testing role.
 
 Here are some topics I may visit in the future, and when I do I'll update this article, or link to the new one:
 
@@ -252,13 +252,13 @@ Here are some topics I may visit in the future, and when I do I'll update this a
 
 * [Software Test Planning Checklist - Ministry of Testing](https://www.ministryoftesting.com/dojo/series/the-testing-planet-2019/lessons/the-software-testing-planning-checklist)
 * [Test Heuristics Cheat Sheet - Ministry of Testing](https://www.ministryoftesting.com/dojo/lessons/test-heuristics-cheat-sheet)
-* [Testing Guid - Chris Kenst](https://guides.kenst.com/)
+* [Testing Guide - Chris Kenst](https://guides.kenst.com/)
 
 ### Tools
 
 * [FreeMind](http://freemind.sourceforge.net/wiki/index.php/Main_Page)
 * [Miro](https://miro.com/)
 * [Postman](https://www.postman.com)
-  [Insomnia](https://insomnia.rest/)
+* [Insomnia](https://insomnia.rest/)
 * [Chrome Dev tools Docs](https://developer.chrome.com/docs/devtools/)
 * [Resources for Software Testers - Ministry of Testing](https://www.ministryoftesting.com/dojo/series/resources) - Requires free login.

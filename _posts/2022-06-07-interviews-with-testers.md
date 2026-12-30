@@ -11,7 +11,7 @@ redirect_from:
   - /interviews-with-testers/
 ---
 
-What better way to learn about the amazing people in the Software Testing Community then reading and watching their interviews.
+What better way to learn about the amazing people in the Software Testing Community than reading and watching their interviews?
 
 In this short post I will introduce you to the Tester of The Day winner and community interviews, and direct you to some other great hosts who interview amazing testers!
 
@@ -19,19 +19,19 @@ In this short post I will introduce you to the Tester of The Day winner and comm
 
 Photo by fauxels: [https://www.pexels.com/photo/top-view-photo-of-people-near-wooden-table-3183150/](https://www.pexels.com/photo/top-view-photo-of-people-near-wooden-table-3183150/ "https://www.pexels.com/photo/top-view-photo-of-people-near-wooden-table-3183150/")
 
-## Tester of The day Winners Interviews
+## Tester of The Day Winners Interviews
 
 The Tester of The Day winners interviews are a great way to get a little more insight into the amazing contributors to the Software Testing Community.
 
-We have classics, like the [interview from winner number 1, Chris McMahon](https://interviews.testeroftheday.com/interviews/2021/02/13/chris-mcmahon.html). Chris goes into some really excellent depth and his story about his favorite bug is not to be missed!
+We have classics, like the [interview from winner number 1, Chris McMahon](https://interviews.testeroftheday.com/interviews/2021/02/13/chris-mcmahon.html). Chris goes into some really excellent depth and his story about his favourite bug is not to be missed!
 
 Make sure to check out the full list of interviews: [https://interviews.testeroftheday.com/](https://interviews.testeroftheday.com/ "https://interviews.testeroftheday.com/")
 
-Are you a winner of Tester of The Day? why not add your interview, simply fill out this form: [https://testeroftheday.com/forms/interview](https://testeroftheday.com/forms/interview "https://testeroftheday.com/forms/interview")
+Are you a winner of Tester of The Day? Why not add your interview, simply fill out this form: [https://testeroftheday.com/forms/interview](https://testeroftheday.com/forms/interview "https://testeroftheday.com/forms/interview")
 
 ## Tester of The Day Community Interviews
 
-It's not only winners that get the opportunity to complete an interview for the Tester of The Day site! So far a [Rhual Singh](https://interviews.testeroftheday.com/interviews/2021/04/18/rahul-singh.html), [Andrew Palmer](https://interviews.testeroftheday.com/interviews/2021/04/18/andrew-palmer.html) and [Alexander Podelko](https://interviews.testeroftheday.com/interviews/2021/04/18/alexander-podelko.html) have taken the opportunity.
+It's not only winners that get the opportunity to complete an interview for the Tester of The Day site! So far [Rahul Singh](https://interviews.testeroftheday.com/interviews/2021/04/18/rahul-singh.html), [Andrew Palmer](https://interviews.testeroftheday.com/interviews/2021/04/18/andrew-palmer.html) and [Alexander Podelko](https://interviews.testeroftheday.com/interviews/2021/04/18/alexander-podelko.html) have taken the opportunity.
 
 Want to join in and add your own interview? Simply fill out this form [https://testeroftheday.com/forms/community-interview](https://testeroftheday.com/forms/community-interview "https://testeroftheday.com/forms/community-interview")
 
@@ -47,9 +47,9 @@ You can check out all of Nicola's interviews here: [https://nicolalindgren.com/c
 
 ## Testing Tales with The Pirate Tester
 
-[Lee "Ahoy there" Marshall](https://twitter.com/ThePirateTester), aka The Pirate Tester, takes on a different approach with video series [Testing Tales](https://twitter.com/ThePirateTester). Lee has already posted interviews with 5 amazing people, including at least one "not a tester", [Bob Salmon](https://www.youtube.com/watch?v=0LhwCzsYDco&list=PLk1f2uumbghTWUgX8KKE5qwy7mxIMFa35&index=2).
+[Lee "Ahoy there" Marshall](https://twitter.com/ThePirateTester), aka The Pirate Tester, takes a different approach with video series [Testing Tales](https://twitter.com/ThePirateTester). Lee has already posted interviews with 5 amazing people, including at least one "not a tester", [Bob Salmon](https://www.youtube.com/watch?v=0LhwCzsYDco&list=PLk1f2uumbghTWUgX8KKE5qwy7mxIMFa35&index=2).
 
-Full disclosure, I've done an interview with Lee myself, spoiler alert it maybe some weeks before it is posted as he has a terrific backlog of videos to edit and post. So make sure you like and subscribe, as the YouTubers love to say.
+Full disclosure, I've done an interview with Lee myself, spoiler alert it may be some weeks before it is posted as he has a terrific backlog of videos to edit and post. So make sure you like and subscribe, as the YouTubers love to say.
 
 You can find the [Testing Tales Playlist here](https://www.youtube.com/watch?v=vwofmO1CmyE&list=PLk1f2uumbghTWUgX8KKE5qwy7mxIMFa35).
 
@@ -57,19 +57,19 @@ You can find the [Testing Tales Playlist here](https://www.youtube.com/watch?v=v
 
 More video interviews, this time Karen Todd, aka @KarenTestsStuff on [Twitter](https://twitter.com/KarenTestsStuff) and [YouTube](https://www.youtube.com/channel/UCaILiR0XEzf0Y1QvibzybCQ). Karen is taking on the topic of Software Testing Advocacy, and has now discussed it with some really great members of the community including [Beth Marshall](https://www.youtube.com/watch?v=W4d_s52FdPg&list=PLoGM4JmbNY0yLVNOdyWUttA8sCnBPlQ-V&index=3), [Erin Hess](https://www.youtube.com/watch?v=Dtuy4HYWDdM&list=PLoGM4JmbNY0yLVNOdyWUttA8sCnBPlQ-V&index=6) and [Simon Tomes](https://www.youtube.com/watch?v=isQCYFmbNUw&list=PLoGM4JmbNY0yLVNOdyWUttA8sCnBPlQ-V&index=5).
 
-[Check out the full playlist of here.](https://www.youtube.com/watch?v=sOGaYJgnQVw&list=PLoGM4JmbNY0yLVNOdyWUttA8sCnBPlQ-V)
+[Check out the full playlist here.](https://www.youtube.com/watch?v=sOGaYJgnQVw&list=PLoGM4JmbNY0yLVNOdyWUttA8sCnBPlQ-V)
 
 ## Contract Testing Podcast with Lewis Prescott
 
 Lewis hosts a [podcast focusing on contract testing](https://www.pactman.co.uk/contract-testing-podcast), and interviews fantastic testers who are on their contract testing journey, and also bring other interesting insights to the table.
 
-Lewis recently [interviewed AJ Wilson](https://www.pactman.co.uk/contract-testing-podcast/episode/ac0227b7/exploratory-testing-apis-with-aj-wilson) and discussed Exploratory Testing API's, definitely worth checking out!
+Lewis recently [interviewed AJ Wilson](https://www.pactman.co.uk/contract-testing-podcast/episode/ac0227b7/exploratory-testing-apis-with-aj-wilson) and discussed Exploratory Testing APIs, definitely worth checking out!
 
 You can listen to all of the episodes at: [https://www.pactman.co.uk/contract-testing-podcast](https://www.pactman.co.uk/contract-testing-podcast "https://www.pactman.co.uk/contract-testing-podcast")
 
 ## But what about???
 
-Did I miss some other places Testers are being interviewed? Let me know! I'll add em on.
+Did I miss some other places Testers are being interviewed? Let me know! I'll add 'em on.
 
 #### Updated
 

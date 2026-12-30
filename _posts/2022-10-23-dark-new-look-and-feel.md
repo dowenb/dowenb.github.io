@@ -17,7 +17,7 @@ date: '2022-10-23 22:58 +0100'
 
 ![Laptop with dark background, Photo by Junior Teixeira](/uploads/pexels-junior-teixeira-2047905.jpg)
 
-If you're a returning visitor, first of all, Thank You!, you might have already noticed things look a little different.
+If you're a returning visitor, first of all, thank you! You might have already noticed things look a little different.
 
 I have updated the theme I am using from [Architect](https://pages-themes.github.io/architect/) to [Chirpy](https://chirpy.cotes.page/). This brings a number of useful features:
 
@@ -28,7 +28,7 @@ I have updated the theme I am using from [Architect](https://pages-themes.github
 
 All posts now live in a /posts/ directory, and I managed to setup redirects using [jekyll-redirect-from](https://github.com/jekyll/jekyll-redirect-from) for all existing posts, so links should still work. If you run into a broken link, please let me know.
 
-I'm still working on getting the tags and catagories right. I expect I'll continue to refine them over time.
+I'm still working on getting the tags and categories right. I expect I'll continue to refine them over time.
 
 I hope you enjoy the new look and feel, please let me know what you think.
 

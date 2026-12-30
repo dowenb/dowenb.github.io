@@ -24,7 +24,7 @@ Your win will have been announced on Twitter and LinkedIn using the hashtag #Tes
 
 You will also be entered into the Testing Hall of Fame website, at [https://www.testeroftheday.com/](https://www.testeroftheday.com/ "https://www.testeroftheday.com/").
 
-## What do do next?
+## What to do next?
 
 Bask in the glory of victory! After that there are two excellent, and optional things you can do!
 
@@ -33,8 +33,8 @@ Bask in the glory of victory! After that there are two excellent, and optional t
 
 ## Not won yet?
 
-Sounds great being a winner for Tester of The Day! and it is!
+Sounds great being a winner for Tester of The Day! And it is!
 
-Not had your chance to shine yet? Fear not, the best way to win is by letting those you work with, in your team, your company or in your testing community how to make a nomination. Then do awesome stuff, and hope they take the hint. You can even go one step further, and nominate them first, they make share the love and nominate you right back!
+Not had your chance to shine yet? Fear not, the best way to win is by letting those you work with, in your team, your company or in your testing community know how to make a nomination. Then do awesome stuff, and hope they take the hint. You can even go one step further, and nominate them first, they may share the love and nominate you right back!
 
-You must know how to nominate someone by now? right if not, see this post: [https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/](https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/ "https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/")
+You must know how to nominate someone by now, right? If not, see this post: [https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/](https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/ "https://www.dowen.me.uk/posts/how-to-nominate-someone-for-testeroftheday/")
