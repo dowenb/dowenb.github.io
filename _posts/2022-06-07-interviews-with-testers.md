@@ -23,17 +23,15 @@ Photo by fauxels: [https://www.pexels.com/photo/top-view-photo-of-people-near-wo
 
 The Tester of The Day winners interviews are a great way to get a little more insight into the amazing contributors to the Software Testing Community.
 
-We have classics, like the [interview from winner number 1, Chris McMahon](https://interviews.testeroftheday.com/interviews/2021/02/13/chris-mcmahon.html). Chris goes into some really excellent depth and his story about his favourite bug is not to be missed!
+We have classics, like the [interview from winner number 1, Chris McMahon](https://interviews.fullsnacktester.com/interviews/2021/02/13/chris-mcmahon.html). Chris goes into some really excellent depth and his story about his favourite bug is not to be missed!
 
-Make sure to check out the full list of interviews: [https://interviews.testeroftheday.com/](https://interviews.testeroftheday.com/ "https://interviews.testeroftheday.com/")
+Make sure to check out the full list of interviews: [https://interviews.fullsnacktester.com/](https://interviews.fullsnacktester.com/ "https://interviews.fullsnacktester.com/")
 
-Are you a winner of Tester of The Day? Why not add your interview, simply fill out this form: [https://testeroftheday.com/forms/interview](https://testeroftheday.com/forms/interview "https://testeroftheday.com/forms/interview")
+I stopped running Tester of The Day in December 2022, so the interview forms are now closed.
 
 ## Tester of The Day Community Interviews
 
-It's not only winners that get the opportunity to complete an interview for the Tester of The Day site! So far [Rahul Singh](https://interviews.testeroftheday.com/interviews/2021/04/18/rahul-singh.html), [Andrew Palmer](https://interviews.testeroftheday.com/interviews/2021/04/18/andrew-palmer.html) and [Alexander Podelko](https://interviews.testeroftheday.com/interviews/2021/04/18/alexander-podelko.html) have taken the opportunity.
-
-Want to join in and add your own interview? Simply fill out this form [https://testeroftheday.com/forms/community-interview](https://testeroftheday.com/forms/community-interview "https://testeroftheday.com/forms/community-interview")
+It's not only winners that get the opportunity to complete an interview for the Tester of The Day site! So far [Rahul Singh](https://interviews.fullsnacktester.com/interviews/2021/04/18/rahul-singh.html), [Andrew Palmer](https://interviews.fullsnacktester.com/interviews/2021/04/18/andrew-palmer.html) and [Alexander Podelko](https://interviews.fullsnacktester.com/interviews/2021/04/18/alexander-podelko.html) have taken the opportunity.
 
 ## Nicola Lindgren Interviews
 

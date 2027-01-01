@@ -11,7 +11,7 @@ categories:
 
 Between the 17th of August 2020 and the 9th of December 2022, I ran a daily celebration of the testing community. While I closed nominations for new winners, I still love celebrating the community. So I'm reposting the interviews from some of the honoured award winners.
 
-This winner's interview was originally posted here: [https://interviews.testeroftheday.com/interviews/2021/02/13/dan-billing](https://interviews.testeroftheday.com/interviews/2021/02/13/dan-billing)
+This winner's interview was originally posted here: [https://interviews.fullsnacktester.com/interviews/2021/02/13/dan-billing](https://interviews.fullsnacktester.com/interviews/2021/02/13/dan-billing)
 
 ## Who?
 
