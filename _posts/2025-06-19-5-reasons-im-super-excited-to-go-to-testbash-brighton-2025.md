@@ -12,14 +12,14 @@ tags:
 permalink: "/posts/5-reasons-i'm-super-excited-to-go-to-testbash-brighton-2025/"
 ---
 
-I'm super excited to be going to [hashtag#TestBash](https://www.linkedin.com/search/results/all/?keywords=%23testbash\&origin=HASH_TAG_FROM_FEED) Brighton UK 2025! For some many reasons:
+I'm super excited to be going to [#TestBash](https://www.linkedin.com/search/results/all/?keywords=%23testbash\&origin=HASH_TAG_FROM_FEED) Brighton UK 2025! For so many reasons:
 
-1. I'm speaking! I'm giving a talk about navigating a career in Quality Engineeirng
-2. I'm an Ambassador! I've volenteered a few times before at TestBash, and
-    it's a prvillage helping everyone get the most from their exprience.
+1. I'm speaking! I'm giving a talk about navigating a career in Quality Engineering
+2. I'm an Ambassador! I've volunteered a few times before at TestBash, and
+    it's a privilege helping everyone get the most from their experience.
 3. I know I'm going to learn a bunch! This will be my 4th time going to 
    TestBash, and each and every time I never fail to learn a ton.
 4. I'll make amazing new connections and pick up with old friends!
 5. Brighton is beautiful and I'll get to visit for a second time.
 
-Are you coming to TestBash this year? OK I burried the lead, I've got a cheeky 10% discount for you. Use code "Speaker\_Ben", or visit [https://ti.to/mot/testbash-brighton-2025/discount/Speaker\_Ben](https://ti.to/mot/testbash-brighton-2025/discount/Speaker_Ben)
+Are you coming to TestBash this year? OK, I buried the lead, I've got a cheeky 10% discount for you. Use code "Speaker\_Ben", or visit [https://ti.to/mot/testbash-brighton-2025/discount/Speaker\_Ben](https://ti.to/mot/testbash-brighton-2025/discount/Speaker_Ben)

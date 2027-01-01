@@ -15,7 +15,7 @@ tags:
 
 In my recent experience, I've found a few things that help set up a successful collaborative testing session.
 
-I've used these to collaborate with members of my team, across multiple disciplines from Product and Data, to Software Developer, for context I'm the only software tester on my team, but not the only one doing testing.
+I've used these to collaborate with members of my team, across multiple disciplines from Product and Data, to Software Developers, for context I'm the only software tester on my team, but not the only one doing testing.
 
 I've also used these techniques when setting up cross-team sessions, including even broader disciplines such as medical knowledge, quality, and safety.
 
@@ -43,7 +43,7 @@ If you're lucky enough to be co-located in an office, make sure to book an appro
 
 ## Bring together the right people
 
-Small groups work well, think 2-5 people. Try out different testing sessions with different mixes of people, to get a broader and more devise view of the software, you might be surprised by the things you find that you might have missed on your own.
+Small groups work well, think 2-5 people. Try out different testing sessions with different mixes of people, to get a broader and more diverse view of the software, you might be surprised by the things you find that you might have missed on your own.
 
 People I often invite to testing sessions, and why:
 
@@ -59,7 +59,7 @@ People I often invite to testing sessions, and why:
 
 Again, I don't invite everyone to every session, but rather I try and guess who might be useful, and interested. Try not to limit yourself, rather hold more sessions and invite more people as an experiment, until you find what works well. Mixing things up to bring in fresh eyes can also be useful, there is no need to stick to the same group each time.
 
-## Setup the software
+## Set up the software
 
 In my context, typically either I run the software that is being tested, or I invite one of the developers who is joining the session to run it.
 
@@ -75,7 +75,7 @@ A final tip, make sure to turn on whatever level of logging you need, and rememb
 
 I find it challenging to facilitate a session, drive the software and take all the notes myself, so I like to ask the group to help me out.
 
-A favor of "multi-player" text editors, such as confluence, in a pinch a Google Doc would work as well. If needed, you can tidy up the notes and throw them in an official tool later.
+I'm in favour of "multi-player" text editors, such as Confluence, in a pinch a Google Doc would work as well. If needed, you can tidy up the notes and throw them in an official tool later.
 
 You probably don't need to write down every thought, and everything you do. You will want to capture enough detail of the steps you take, your expectations, and your observations to make meaningful conclusions.
 
@@ -93,7 +93,7 @@ Keep picking new paths until your time-box is up. If there is more to learn, pla
 
 ## Group reflection
 
-Making time, about 5-10 minutes, at the end of the session to reflect is a great way to practice continuous improvement.
+Making time, about 5-10 minutes, at the end of the session to reflect is a great way to practise continuous improvement.
 
 When working with groups who were not traditional software testers, I found writing down the reflections very powerful.
 
@@ -107,11 +107,11 @@ Across a few months of working with a group of talented Medical Knowledge Engine
 
 ## Go forth, and test together!
 
-In summary, I strongly encourage you to go forth and form some groups and practice collaborative testing.
+In summary, I strongly encourage you to go forth and form some groups and practise collaborative testing.
 
 * Agree on a mission
 * Invite 2-5 people
-* Setup the software
+* Set up the software
 * Take notes
 * Share an adventure
 * Reflect on the experience

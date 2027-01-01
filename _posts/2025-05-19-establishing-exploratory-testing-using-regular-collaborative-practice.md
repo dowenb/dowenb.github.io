@@ -20,9 +20,9 @@ After 6 months, I had worked with most of the Medical Knowledge Engineers from e
 
 1\. They found pairing and exploring fun, finding real joy in work being more sociable in a way that their previous ways of working didn't encourage.
 
-2\. There was a huge bump in knowledge sharing, even between different engineers in the same team, by practicing doing the testing together, and observing and asking questions.
+2\. There was a huge bump in knowledge sharing, even between different engineers in the same team, by practising doing the testing together, and observing and asking questions.
 
-3\. By including more people earlier in the process, they find issues sooner and at the same time reduce bias introduced when a single engineer worked on their own.
+3\. By including more people earlier in the process, they found issues sooner and at the same time reduce bias introduced when a single engineer worked on their own.
 
 Do you work collaboratively and pair or ensemble on your testing activities?
 

@@ -14,9 +14,9 @@ last_modified_at: '2023-06-12 19:42:54 +0000'
 
 ## Developers can't test and other lies
 
-Developers can't test, testers just break code and don't even use tools in their testing! After all Testers are just failed Developers, right?
+Developers can't test, testers just break code and don't even use tools in their testing! After all, Testers are just failed Developers, right?
 
-OK these are maybe some of the more extreme myths about software testing, and I bet you have heard some hum-dinners in your time.
+OK, these are maybe some of the more extreme myths about software testing, and I bet you have heard some humdingers in your time.
 
 I like to think, we can all benefit from learning more about testing and assessing quality, I know I still have loads more to learn. And while I've cross-posted some of my blogs onto Developer focused communities, now I'm going a step further and creating a series I'm calling **Testing for Developers**.
 
@@ -32,7 +32,7 @@ I like to think, we can all benefit from learning more about testing and assessi
 * I will collaborate with Developers and Testers to map out ideas and produce content
 * We will write blogs, record Rackets and maybe record YouTube videos
 * Work created as part of the series will link back here
-* Where work is created with others, it will primarily or additionally be posted and there accounts, and will be linked to or reproduced here
+* Where work is created with others, it will primarily or additionally be posted on their accounts, and will be linked to or reproduced here
 * Credit will always be given to all contributors for work done together, wherever it's published
 
 ## Topics

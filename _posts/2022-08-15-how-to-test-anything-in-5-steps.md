@@ -29,7 +29,7 @@ Build models that help describe the behaviour of the system you are testing, and
 
 Reviewing work with others is important for a number of reasons, mainly because by updating it with input from multiple people we can reduce bias from what we know ourselves and get closer to a truth that is useful.
 
-You can use questions get useful feedback on your model, such as:
+You can use questions to get useful feedback on your model, such as:
 
 * What is missing?
 * What isn't correct?
@@ -44,7 +44,7 @@ Now you've got an iteration of your model, you have some ideas about how the sys
 
 The goal here is to explore to learn useful information, where to focus is going to depend on your context. Here are some things you might want to learn:
 
-* If reviewers didn't agree, find out how the system behaves now?
+* If reviewers didn't agree, find out how the system behaves now
 * You identified behaviours that are important, do they indeed behave as you expect?
 
 Your model will have gaps, open questions, fill those knowledge gaps with exploration. You can run your exploratory testing in many ways, use your current model as a guide about what is important, and how you think the system should behave.
@@ -67,9 +67,9 @@ When the next change comes along, you can build on existing models and create ne
 
 ## How others test anything
 
-My esteemed colleague [James Thomas](https://twitter.com/qahiccupps) as his own take on how to test anything, these are complementary to what I've said above and less cyclical.
+My esteemed colleague [James Thomas](https://twitter.com/qahiccupps) has his own take on how to test anything, these are complementary to what I've said above and less cyclical.
 
-You can read find out more about James's approach:
+You can find out more about James's approach:
 
 [https://qahiccupps.blogspot.com/2020/05/how-to-test-anything.html](https://qahiccupps.blogspot.com/2020/05/how-to-test-anything.html "https://qahiccupps.blogspot.com/2020/05/how-to-test-anything.html")
 
@@ -77,7 +77,7 @@ You can read find out more about James's approach:
 
 ## Graphical Test Planning
 
-My cyclical approach to testing is based on the **Capture**, **Review** **Update** from Graphical Test Planning (GTP), developed by Hardeep Sharma from Citrix Systems, many years ago.
+My cyclical approach to testing is based on the **Capture**, **Review**, **Update** from Graphical Test Planning (GTP), developed by Hardeep Sharma from Citrix Systems, many years ago.
 
 You can learn a little more about GTP here:  
 [https://sites.google.com/site/gtpfortest/](https://sites.google.com/site/gtpfortest/ "https://sites.google.com/site/gtpfortest/")

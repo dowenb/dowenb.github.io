@@ -31,7 +31,7 @@ One tool I've been learning recently is [Maestro](https://maestro.mobile.dev/), 
 
 ## 3 Accessibility
 
-Testing for web accessibility is way easier, not least before the [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) are written with the Web in mind. Two difficulties I've found so far with testing for mobile accessibility are the frustrating inconsistency in accessibility features and tooling to test on each platform.
+Testing for web accessibility is way easier, not least because the [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) are written with the Web in mind. Two difficulties I've found so far with testing for mobile accessibility are the frustrating inconsistency in accessibility features and tooling to test on each platform.
 
 Google's Android has [Accessibility Scanner](https://support.google.com/accessibility/android/answer/6376570?hl=en-GB), and Apple iOS has the [Accessibility Inspector,](https://developer.apple.com/library/archive/documentation/Accessibility/Conceptual/AccessibilityMacOSX/OSXAXTestingApps.html) one comes as an app to install on your device, real or emulated, and the other is a tool built into Apple MacOS you use together with the iPhone Simulator.
 
@@ -47,11 +47,11 @@ There are 3 main test environments you will need for mobile:
 
 CI/CD can be especially painful, especially for Apple devices where you still can't escape the need for an Apple device at some point in the chain. Hosted platforms do exist to solve this problem, at a price, such as [bitrise](https://bitrise.io/).
 
-Oh did I mention, web will run on almost anything, so CI/CD can run pretty much anywhere, a win for web.
+Oh, did I mention, web will run on almost anything, so CI/CD can run pretty much anywhere, a win for web.
 
 ## 5 Risks
 
-While web and mobile maybe share a bunch of common risks to quality, both need to be fast, secure, and usable, mobile does have some unique risks.
+While web and mobile may share a bunch of common risks to quality, both need to be fast, secure, and usable, mobile does have some unique risks.
 
 Is your app something people might try and use while driving? Therefore you might need to introduce a driving mode to reduce the risk users feel the need to get hands-on with their devices.
 

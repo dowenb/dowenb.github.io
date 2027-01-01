@@ -29,11 +29,11 @@ I have my own opinions on this, from my own experience, context and opinions. An
 
 2\. Those skills take time, effort and mental capacity to get good at. It's an investment not everyone is willing to, or has capacity to do.
 
-3\. Though ensemble testing, and other collaborative ways of working, anyone involved in using of creating software can usefully and meaningfully contribute to the testing effort. In doing so, they may pick up some theory and skills in testing.
+3\. Through ensemble testing, and other collaborative ways of working, anyone involved in using or creating software can usefully and meaningfully contribute to the testing effort. In doing so, they may pick up some theory and skills in testing.
 
-4\. Having a person who is able to focus on the role of Testing, had a good opportunity to learn and practice the craft of testing in a deeper way, faster, then someone who splits their capacity between Testing and other activities. Testers can be efficient force multipliers
+4\. Having a person who is able to focus on the role of Testing, has a good opportunity to learn and practice the craft of testing in a deeper way, faster, than someone who splits their capacity between Testing and other activities. Testers can be efficient force multipliers.
 
-5\. Having experience in other part of product development can give a dedicated Tester skills that are advantageous to their Testing work. Be this product management, software development, design, operations, security, infrastructure, support or other roles.
+5\. Having experience in other parts of product development can give a dedicated Tester skills that are advantageous to their Testing work. Be this product management, software development, design, operations, security, infrastructure, support or other roles.
 
 6\. By working collaboratively, we can get some of the advantages of knowing testing deeply, software development and other roles deeply and combine them, without one person needing to already know all these things. Accelerating access to the benefit of this wide knowledge.
 
@@ -43,8 +43,8 @@ I clearly wasn't as far away from the original intention of Principle 7 as I tho
 
 ![](/uploads/alan-agrees.PNG)
 
-Reading some other responses to the thread, there is clearly a bunch of different opinions around if Developers can test, where there was some commonality and agreement it was that:
+Reading some other responses to the thread, there is clearly a bunch of different opinions around if Developers can test. Where there was some commonality and agreement, it was that:
 
 1. Deep and skilful testing takes time and dedication to learn
 2. Anyone able and willing to put in that time and dedication could learn how to test deeply
-3. In order for anyone to be successful in becoming a skilful testers, they must have the right support, a desire and capacity to do so
+3. In order for anyone to be successful in becoming a skilful tester, they must have the right support, a desire and capacity to do so

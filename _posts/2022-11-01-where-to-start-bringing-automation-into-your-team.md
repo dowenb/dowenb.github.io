@@ -32,7 +32,7 @@ Identify the problem you want to solve with automation, I'm thinking:
 
 ### 3. Design a small experiment
 
-Design the smallest possible experiment that has a chance of giving you something useful. Nothing motivates better then results!
+Design the smallest possible experiment that has a chance of giving you something useful. Nothing motivates better than results!
 
 Maybe write one small test, and experiment how to get it running, progressively more usefully.
 

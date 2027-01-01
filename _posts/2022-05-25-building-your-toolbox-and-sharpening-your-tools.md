@@ -15,7 +15,7 @@ Too long, didn't read:
 
 * Tools can include mental models, methods or software
 * Get inspired by following people on social media, read blogs and attend conferences
-* Learn new tools from resources such as presentations, blogs. books, tutorials and courses
+* Learn new tools from resources such as presentations, blogs, books, tutorials and courses
 * Create regular opportunities to practice using tools, so you can be comfortable using them and even teaching others
 
 ## Quality Engineering
@@ -30,7 +30,7 @@ In response I gleefully welcome Meg to my world, where I attempt to blend all of
 
 [https://twitter.com/FullSnackTester/status/1529206878793871361](https://twitter.com/FullSnackTester/status/1529206878793871361 "https://twitter.com/FullSnackTester/status/1529206878793871361")
 
-Think about this a bit more, what did I mean and how can it be helpful for others?
+Thinking about this a bit more, what did I mean and how can it be helpful for others?
 
 ## Build your toolbox
 
@@ -64,10 +64,10 @@ By running short experiments, we can quickly find out if something is worth furt
 
 Now you know a bunch of new things, you have new tools in your toolbox! This is a great start, because it expands your knowledge base and helps you choose more specific tools for the problems you encounter.
 
-What I find, is that however much knowledge I consume, however much theory I ingest, I don't feel comfortable using tools until I've spent a good amount of time being uncomfortable and practice using them.
+What I find, is that however much knowledge I consume, however much theory I ingest, I don't feel comfortable using tools until I've spent a good amount of time being uncomfortable and practising using them.
 
-Around the start of the year I had done some good learning Exploratory Testing form resources, but I was not comfortable using it regularly.
+Around the start of the year I had done some good learning Exploratory Testing from resources, but I was not comfortable using it regularly.
 
-In order to sharpen my Exploratory Testing skills I setup regular sessions to practice, every week and on the software my team is working on. This worked better then I hoped, and I am now comfortable Exploring and working with others introduce them to the method.
+In order to sharpen my Exploratory Testing skills I set up regular sessions to practice, every week and on the software my team is working on. This worked better than I hoped, and I am now comfortable Exploring and working with others to introduce them to the method.
 
 In summary: Create regular opportunities to practice using tools.

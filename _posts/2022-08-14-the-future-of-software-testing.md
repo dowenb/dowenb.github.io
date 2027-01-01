@@ -17,13 +17,13 @@ I will give you a brief insight into my Past and Present as a Software Tester, a
 
 ## The Past
 
-Like many, I started my career in a team of Testers, in my case the System 1 test team at Citrix. Over the course of my 5 years at Citrix, we transition from a central team with director level line-management to a distributed team.
+Like many, I started my career in a team of Testers, in my case the System 1 test team at Citrix. Over the course of my 5 years at Citrix, we transitioned from a central team with director level line-management to a distributed team.
 
 We still had a Test Manager, who was my line manager. What did change is that I moved from working in a central team, to working directly with a team, alongside developers. We started to adopt Agile ceremonies, such as stand-ups, backlog grooming, story point poker estimations, yes my friends, we did an "Agile Transformation". Fun times.
 
 While I gained in closeness to the Developers, I also lost out, as previously I had been able to do a lot of pair working in the test team, now I was a lone Tester among Devs.
 
-After Citrix, I had a number of other roles and titles. I did a stint as a Quality Manager, where I managed people and testing at a small consultancy. I picked up a year and half experience almost exclusively writing test automation, again in a team with devs, this time they paired with me, I leaned a lot but I wasn't able to influence meaningful change.
+After Citrix, I had a number of other roles and titles. I did a stint as a Quality Manager, where I managed people and testing at a small consultancy. I picked up a year and a half experience almost exclusively writing test automation, again in a team with devs, this time they paired with me, I learned a lot, but I wasn't able to influence meaningful change.
 
 ## The Present
 
@@ -39,9 +39,9 @@ I'm well aware it's a privilege to work in such a role, and I hope more and more
 
 So, what is my future looking like? Well, currently I have a very broad range of skills, some deep and some shallow. And I want to grow in multiple dimensions, I want to pick up more specialisations, such as Security, and go deeper with some of my shallow skills like Performance testing.
 
-Ultimately, the more I mature into my career the more I realise it's all about the people. The people I work with, and support directly in my role. The people who use the software that my team creates, internally, and then people who ultimately use our products.
+Ultimately, the more I mature into my career the more I realise it's all about the people. The people I work with, and support directly in my role. The people who use the software that my team creates, internally, and the people who ultimately use our products.
 
-As such, my main growth area for the future, is to further focused on my impact on people, using my technical skills as a foundation to make this possible.
+As such, my main growth area for the future, is to further focus on my impact on people, using my technical skills as a foundation to make this possible.
 
 What might this look like?
 
@@ -52,14 +52,14 @@ What might this look like?
 
 ## The Future, for the role
 
-My predictions for the role of the Software Tester in the future, let's say 5-10 years scale:
+My predictions for the role of the Software Tester in the future, let's say on a 5-10 year scale:
 
 * Tooling and frameworks will continue to reduce the need for some parts of testing
 * Developers will be expected to pick up more testing skills and do more testing
 * Experienced Testers will be expected to work across multiple teams
 * As test automation gets easier with better tooling, and testers get more experienced, the lines between Tester and Dev blur further
-* Exploratory Testing grows in popularity as a compliment to automation, and scripted step-based testing is limited in regulated industries and those orgs who traditionally move slower
-* Due to the cyclical nature of the industry, centralised test teams make comeback
+* Exploratory Testing grows in popularity as a complement to automation, and scripted step-based testing is limited in regulated industries and those orgs who traditionally move slower
+* Due to the cyclical nature of the industry, centralised test teams make a comeback
 
 ## When is a Tester, Not a Tester
 

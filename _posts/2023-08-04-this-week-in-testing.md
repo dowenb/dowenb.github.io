@@ -19,4 +19,4 @@ Getting the opportunity to encourage conversations and support others to come an
 
 I found out recently that one of my team members really dislikes facilitating or hosting events, especially outside of our team. He actively dislikes it and avoids it. Reflecting on this, I realised that it's something I've grown very comfortable with, and I've had a bunch of positive feedback for sessions I facilitate.
 
-Over all, hosting is great, would recommend. Especially if you get to co-host with Simon!
+Overall, hosting is great, would recommend. Especially if you get to co-host with Simon!

@@ -10,15 +10,15 @@ redirect_from:
   - /what-does-quality-mean-to-me/
 ---
 
-There are many definitions of Software and Product "Quality". For a long time, earlier in my career, I did much to ignore the topic and felt it was intangible. The definitions that I had at the time were all about only the Correctness, the strict conformance to well specified requirements.
+There are many definitions of Software and Product "Quality". For a long time, earlier in my career, I did much to ignore the topic and felt it was intangible. The definitions that I had at the time were all about only Correctness, the strict conformance to well specified requirements.
 
 Over the last 3+ years I've massively increased my external communication with the wider testing community. I've read blogs, watched presentations and I've tested a bunch more software.
 
-Now, I'm approaching a point I've got some kind of grasp of software quality, in a way that can be usefully and concisely defined.
+Now, I'm approaching a point where I've got some kind of grasp of software quality, in a way that can be usefully and concisely defined.
 
 ## What does quality mean to me?
 
-### I posted this one Twitter:
+### I posted this on Twitter:
 
 ![](/uploads/quality-tweet.PNG)
 
@@ -28,17 +28,17 @@ Now, I'm approaching a point I've got some kind of grasp of software quality, in
 
 In my experience, users and other people who matter make their judgement on the quality of your product taking into account external influences, such as current competition and competing solutions. They are also likely to be influenced based on current local, national or global situations, such as Brexit or the COVID-19 Pandemic.
 
-And that is before you take into account the influence on their judgement from personal factors, such as fanatical independence, levels of stress, mood and any other thing you could possibly think of. These individual influences are difficult to take into account, and realistically we probably won't be able to account for them all, but instead simply accept the risks this raises in many cases.
+And that is before you take into account the influence on their judgement from personal factors, such as financial independence, levels of stress, mood and any other thing you could possibly think of. These individual influences are difficult to take into account, and realistically we probably won't be able to account for them all, but instead simply accept the risks this raises in many cases.
 
-So, the product is judged based on it's Goodness, Usefulness and Correctness alongside other external influences. As such any measurement of quality is only a snapshot of the current sentiment of the group of people who you have been able to gather at the point feedback is collected.
+So, the product is judged based on its Goodness, Usefulness and Correctness alongside other external influences. As such any measurement of quality is only a snapshot of the current sentiment of the group of people who you have been able to gather at the point feedback is collected.
 
-For example Windows XP was considered by many as a huge leap forward in quality when it was first released in 2001. But how would you feel if I gave you XP to use now?
+For example, Windows XP was considered by many as a huge leap forward in quality when it was first released in 2001. But how would you feel if I gave you XP to use now?
 
-So, the code many not change, the product is the same, but the quality may be reduced over time as context changes.
+So, the code may not change, the product is the same, but the quality may be reduced over time as context changes.
 
 ## My definition doesn't exist in isolation
 
-In order to come to this definition, I've spoke to, read and consumed from many great Testers. Notability [Dan Ashby](https://twitter.com/DanAshby04), whom I am now lucky enough to work with, and [Stu C](https://twitter.com/StooCrock).
+In order to come to this definition, I've spoken to, read and consumed from many great Testers. Notably [Dan Ashby](https://twitter.com/DanAshby04), whom I am now lucky enough to work with, and [Stu C](https://twitter.com/StooCrock).
 
 ### Quality Panel
 
@@ -46,13 +46,13 @@ I also took part in a [Quality Panel](https://www.ministryoftesting.com/dojo/ser
 
 ### Quality Aspects
 
-In the last few months, I've started making use of [Risk Storming,](https://riskstormingonline.com/) and I love it! The focus the Test Sphere cards can give you on Quality Aspects (aka Quality Characteristics) are really powerful.
+In the last few months, I've started making use of [Risk Storming,](https://riskstormingonline.com/) and I love it! The focus the Test Sphere cards can give you on Quality Aspects (aka Quality Characteristics) is really powerful.
 
 ![](/uploads/risk-storming-installability.PNG)
 
 If we take a single Characteristic, say **Installability**, now we can focus not on the risks to the whole product, not on the quality of the whole product. We can focus just on this one aspect.
 
-When we break down product quality into smaller parts, and prioritize them, it can make it much more tangible and we can make more useful assessments.
+When we break down product quality into smaller parts, and prioritise them, it can make it much more tangible and we can make more useful assessments.
 
 ### Implicit and Explicit asks
 
@@ -60,7 +60,7 @@ One thing the focus on Quality Aspects, and the definition of quality beyond cor
 
 A really great explanation of this is written up by another fantastic tester, and Exploratory Testing legend, [Callum Akehurst-Ryan](https://callumakehurstryansblog.wordpress.com/about-me/)**,** in the post [WHY CHECKING AN AC ISN’T ENOUGH](https://callumakehurstryansblog.wordpress.com/2021/08/25/why-checking-an-ac-isnt-enough/).
 
-### On accessing and measuring quality
+### On assessing and measuring quality
 
 OK, so now I've defined what quality means to me. But, is this useful?
 
@@ -68,7 +68,7 @@ I feel that this short definition hides a huge amount of detail, of course it do
 
 What I'm missing, still, is a way to strike a balance on how to measure and describe the current quality of a product, and report on that usefully. On one side, there is the huge amount of valuable and highly contextual detail you can gain from detailed testing notes and detailed reports. On the other, the "gut feel" RAG rating, or star rating.
 
-Details are great, for communicating with Engineers and the team, but are hard to "report upwards". RAG statuses, or traffic light style ratings are _course_ and really don't provide enough context to be an honest current reflection of quality. Both ways have risks, and are not appropriate to communicate with everyone.
+Details are great, for communicating with Engineers and the team, but are hard to "report upwards". RAG statuses, or traffic light style ratings are _coarse_ and really don't provide enough context to be an honest current reflection of quality. Both ways have risks, and are not appropriate to communicate with everyone.
 
 To be clear, I don't have the answer here, I'm still working on it.
 

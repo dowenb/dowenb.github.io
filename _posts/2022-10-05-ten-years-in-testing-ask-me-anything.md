@@ -46,7 +46,7 @@ See my post [When is a Tester not a Tester?](https://www.dowen.me.uk/posts/posts
 
 > Question: What's been your biggest "high" in testing in your 10 year career so far?
 
-Winner a "Make it happen" award for my work on Customer Empathy at Citrix was a pretty huge high! Putting engineers in front of real customers was a thrill.
+Winning a "Make it happen" award for my work on Customer Empathy at Citrix was a pretty huge high! Putting engineers in front of real customers was a thrill.
 
 A major highlight of that journey was supporting a customer who I had brought into the office, to do a presentation at a Citrix user group reflecting back their experience, and encouraging others to get involved.
 
@@ -54,9 +54,9 @@ A major highlight of that journey was supporting a customer who I had brought in
 
 Directly before being a Tester, I completed a degree at University in "Forensic and Security Technologies". There are so many things from my time at university that help me in Testing.
 
-A 3 highlights include:
+3 highlights include:
 
-* My year as an elected officer in the students union, that taught me about advocacy and representation
+* My year as an elected officer in the students' union, that taught me about advocacy and representation
 * My modules on Business Analysis and Design, where I learned about gathering and analysing requirements
 * Principles of forensic computing, where I learned about the concept of documenting things in a way that another competent person can reproduce my work
 
@@ -70,7 +70,7 @@ _"Computers don't have problems, people have problems. When solving a problem, r
 
 > Question: What piece of advice would have saved you the most heartache, had you known it earlier in your career?
 
-Answer: I am technical, and when developers called me non-technical, what they might really meant was "I don't want to be challenged about this bit, because I'm not confident about it myself".
+Answer: I am technical, and when developers called me non-technical, what they might really have meant was "I don't want to be challenged about this bit, because I'm not confident about it myself".
 
 ## Question 3
 
@@ -98,7 +98,7 @@ Answer: OK, I think this calls for a list, no particular order:
 Answer: Another list:
 
 * Test in public, by this I mean tell the team what I'm testing and when, and share my notes openly
-* Favor pairing and group working, over doing it myself and working in isolation
+* Favour pairing and group working, over doing it myself and working in isolation
 
 > Question: Why you stayed in testing
 
@@ -125,7 +125,7 @@ Replying to [@FullSnackTester](https://twitter.com/FullSnackTester)
 
 > Question: What has changed / improved in the industry during that period?
 
-Answer: Two complementary things, the raise of good automation tools and frameworks that are easy to pick up and use, and the rise of the Exploratory Testing movement, where investigative testing is valued as complementary to automation.
+Answer: Two complementary things, the rise of good automation tools and frameworks that are easy to pick up and use, and the rise of the Exploratory Testing movement, where investigative testing is valued as complementary to automation.
 
 > How have you improved your testing craft?
 

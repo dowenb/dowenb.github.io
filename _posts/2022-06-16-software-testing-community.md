@@ -28,7 +28,7 @@ Photo by Dio Hasbi Saniskoro: [https://www.pexels.com/photo/people-doing-group-h
 
 Source: [https://associationforsoftwaretesting.org/about-the-ast-a-professional-body-for-testers/](https://associationforsoftwaretesting.org/about-the-ast-a-professional-body-for-testers/ "https://associationforsoftwaretesting.org/about-the-ast-a-professional-body-for-testers/")
 
-Full disclosure, I am an AST member! I took advantage of their new "Pay what you can" model, and with this membership is really very accessible. AST have a Slack group, blog syndication for members and run CAST, [the Conference of the Association for Software Testing](https://associationforsoftwaretesting.org/conference/).
+Full disclosure, I am an AST member! I took advantage of their new "Pay what you can" model, and with this, membership is really very accessible. AST have a Slack group, blog syndication for members and run CAST, [the Conference of the Association for Software Testing](https://associationforsoftwaretesting.org/conference/).
 
 Website: [https://associationforsoftwaretesting.org/](https://associationforsoftwaretesting.org/ "https://associationforsoftwaretesting.org/")
 
@@ -38,7 +38,7 @@ LinkedIn: [https://www.linkedin.com/company/association-for-software-testing/](h
 
 ## Ministry of Testing
 
-> Our StoryWe’ve come a long way from our modest beginnings in 2007. The long timers in our community will know that Ministry of Testing started out at The Software Testing Club. A humble forum that, over the years, grew into an amazing and thriving online community of testers. The Software Testing Club forum is now switched off, but our online community continues to grow and discuss all things testing on our shiny new forum [The Club](https://club.ministryoftesting.com/).
+> We’ve come a long way from our modest beginnings in 2007. The long timers in our community will know that Ministry of Testing started out at The Software Testing Club. A humble forum that, over the years, grew into an amazing and thriving online community of testers. The Software Testing Club forum is now switched off, but our online community continues to grow and discuss all things testing on our shiny new forum [The Club](https://club.ministryoftesting.com/).
 
 Source: [https://www.ministryoftesting.com/about](https://www.ministryoftesting.com/about "https://www.ministryoftesting.com/about")
 
@@ -54,15 +54,15 @@ LinkedIn: [https://www.linkedin.com/company/ministry-of-testing/](https://www.li
 
 ### Ministry of Testing Meetups
 
-You can't get much more local testing community then the MoT meet-ups! They are a great way to meet Testers in your local area, and an amazing opportunity to present.
+You can't get much more local testing community than the MoT meet-ups! They are a great way to meet Testers in your local area, and an amazing opportunity to present.
 
-Many of the best in the industry started by presenting at meet-ups such as these, and they still often bring their talks to meet-ups first, to test their ideas and practice ahead of larger conferences.
+Many of the best in the industry started by presenting at meet-ups such as these, and they still often bring their talks to meet-ups first, to test their ideas and practise ahead of larger conferences.
 
 List of meetups: [https://www.ministryoftesting.com/meetups](https://www.ministryoftesting.com/meetups "https://www.ministryoftesting.com/meetups")
 
 ## Test Automation University
 
-TAU is an amazing resource to learn, for free, about Test Automation! There is also an active slack community, with channels focusing around each course and more generally helping each-other learn.
+TAU is an amazing resource to learn, for free, about Test Automation! There is also an active slack community, with channels focusing around each course and more generally helping each other learn.
 
 Website: [https://testautomationu.applitools.com/](https://testautomationu.applitools.com/ "https://testautomationu.applitools.com/")
 
@@ -72,13 +72,11 @@ Twitter: [https://twitter.com/TestAutomationU](https://twitter.com/TestAutomatio
 
 LinkedIn: [https://www.linkedin.com/company/testautomationu/](https://www.linkedin.com/company/testautomationu/ "https://www.linkedin.com/company/testautomationu/")
 
-LinkedIn:
-
 ## Test Tribe
 
 > This is a story of passion for Software Testing. A story of making change happen. A story of sincere attempt to bring more glory to the craft of Testing.
 
-The Test Tribe run a regular events and have a thriving [community on Discord](https://discord.gg/4qcSKMjVhY).
+The Test Tribe run regular events and have a thriving [community on Discord](https://discord.gg/4qcSKMjVhY).
 
 Website: [https://www.thetesttribe.com/](https://www.thetesttribe.com/ "https://www.thetesttribe.com/")
 
@@ -98,6 +96,6 @@ Twitter: [https://twitter.com/TheTestChat](https://twitter.com/TheTestChat "http
 
 ## Testers Hangout
 
-Started by [Lee "The Pirate Tester" Marshall](https://twitter.com/ThePirateTester) as a support network around the start of the UK Lock-down in 2020. The Testers Hangout has grown organically and has been a great way for me to meet some really amazing human beings from the world of Software Testing!
+Started by [Lee "The Pirate Tester" Marshall](https://twitter.com/ThePirateTester) as a support network around the start of the UK lockdown in 2020. The Testers Hangout has grown organically and has been a great way for me to meet some really amazing human beings from the world of Software Testing!
 
 Discord Group: [https://discord.gg/TTqv3t5e3K](https://discord.gg/TTqv3t5e3K)
